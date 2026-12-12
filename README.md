@@ -16,7 +16,7 @@ Market-intelligence teams grow and maintain product databases from incoming data
 - [x] Generate the messy incoming feed and answer key
 - [x] Standardize and match (brand-blocked fuzzy matching with rule checks)
 - [x] Tier results: auto-match, review, escalate
-- [ ] Load data into Snowflake and run QC SQL
+- [x] Load data into Snowflake and run QC SQL
 - [ ] Dashboard and findings summary
 
 ## Findings so far (master data quality)
@@ -51,6 +51,8 @@ The v1 errors were all fake products (not in the master) whose model number diff
 | Typo | 30 | 28 | 0 |
 | Not in master | 0 | 40 | 0 |
 | Duplicate records (all types) | 32 | 8 | 0 |
+
+Duplicate detection: 32 of 32 auto-matched duplicate records were grouped with their original and no unrelated records were merged.
 
 ## Method (planned)
 1. Standardize brand and model strings (uppercase, strip punctuation and spaces).
