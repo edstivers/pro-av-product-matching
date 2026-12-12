@@ -28,6 +28,29 @@ Market-intelligence teams grow and maintain product databases from incoming data
 - 536 aliases point to more than one product within a brand, so these can't be auto-matched safely.
 - About 21% of rows contain wildcard model patterns (such as 27BK55YP-*). 347 of 1,317 patterns have fewer than 5 literal characters and are too loose for automatic matching.
 - UPC is missing on 53% of rows, so it can't be the primary matching key.
+## Results
+
+### Matching rules: before and after
+
+| Version | Auto-match | Review | Escalate | Auto-match precision | In-master recall |
+|---|---:|---:|---:|---:|---:|
+| v1: score, gap, and size rules | 411 | 68 | 1 | 96.6% | 90.2% |
+| v2: adds tail-variant rule | 387 | 92 | 1 | 100.0% | 88.0% |
+
+The v1 errors were all fake products (not in the master) whose model number differed from a real one only in the last character. A string-similarity score can't tell that apart from a typo, so v2 sends any match whose edit falls in the last two characters to human review. This trades some recall for zero wrong auto-matches.
+
+### Outcome by record type (v2)
+
+| Record type | Auto-match | Review | Escalate |
+|---|---:|---:|---:|
+| Clean | 65 | 2 | 0 |
+| Lowercase | 68 | 2 | 0 |
+| Hyphen to space | 71 | 4 | 1 |
+| Retailer words added | 60 | 3 | 0 |
+| Brand variant | 61 | 5 | 0 |
+| Typo | 30 | 28 | 0 |
+| Not in master | 0 | 40 | 0 |
+| Duplicate records (all types) | 32 | 8 | 0 |
 
 ## Method (planned)
 1. Standardize brand and model strings (uppercase, strip punctuation and spaces).
