@@ -14,8 +14,8 @@ Market-intelligence teams grow and maintain product databases from incoming data
 - [x] Profile the master data
 - [x] Clean brand names and build an alias table
 - [x] Generate the messy incoming feed and answer key
-- [ ] Standardize and match (brand-blocked fuzzy matching with rule checks)
-- [ ] Tier results: auto-match, review, escalate
+- [x] Standardize and match (brand-blocked fuzzy matching with rule checks)
+- [x] Tier results: auto-match, review, escalate
 - [ ] Load data into Snowflake and run QC SQL
 - [ ] Dashboard and findings summary
 
