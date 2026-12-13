@@ -22,8 +22,7 @@ Market-intelligence teams grow and maintain product databases from incoming data
 - [x] Generate the messy incoming feed and answer key
 - [x] Standardize and match (brand-blocked fuzzy matching with rule checks)
 - [x] Tier results: auto-match, review, escalate
-- [x] Load data into Snowflake and run QC SQL
-- [x] Dashboard and findings summary
+- [x] Tableau Public Dashboard
 
 ## Findings so far (master data quality)
 - Brand spellings: 132 raw values collapsed to 131 after trimming whitespace and case. ViewSonic appeared with and without a leading space.
@@ -54,20 +53,21 @@ Synthetic incoming feed: 480 records (400 known products, 40 not in master, 40 d
 
 Typos are the hardest case: only 30 of 60 typo records auto-matched, and the rest went to review.
 
-## Method (planned)
+## Method
 1. Standardize brand and model strings (uppercase, strip punctuation and spaces).
 2. Block by brand so only same-brand records are compared.
 3. Score candidates with RapidFuzz against the alias table.
 4. Apply rules: screen size must be within a set tolerance, and ambiguous aliases or loose wildcards go to review.
 5. Tier outcomes: auto-match, human review, escalate (no credible match).
 6. Measure precision and recall against the answer key.
+7. Flag duplicate records that match the same master product.
 
 ## Repository layout
 - data/ (raw download, incoming feed, answer key)
 - data/processed/ (alias and pattern tables)
 - notebooks/ (profiling, cleaning, matching)
-- sql/ (Snowflake load and QC queries)
 - reports/ (findings)
+- images/ (dashboard screenshot)
 
 ## How to reproduce
 1. Download the dataset CSV from the ENERGY STAR Certified Displays page and save it as data/energystar_displays_raw.csv.
