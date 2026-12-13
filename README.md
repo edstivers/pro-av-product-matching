@@ -1,5 +1,11 @@
 # Pro AV Product Matching and Data Quality Pipeline
 
+## Dashboard
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/ProAVProductMatchingResults/ProAVMatchingDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+![Pro AV matching dashboard](images/dashboard.png)
+
 ## Business question
 When a vendor sends a messy list of display and signage products, how much can be matched automatically to a clean product database, how much needs human review, and what data-quality problems does the feed contain?
 
@@ -17,7 +23,7 @@ Market-intelligence teams grow and maintain product databases from incoming data
 - [x] Standardize and match (brand-blocked fuzzy matching with rule checks)
 - [x] Tier results: auto-match, review, escalate
 - [x] Load data into Snowflake and run QC SQL
-- [ ] Dashboard and findings summary
+- [x] Dashboard and findings summary
 
 ## Findings so far (master data quality)
 - Brand spellings: 132 raw values collapsed to 131 after trimming whitespace and case. ViewSonic appeared with and without a leading space.
