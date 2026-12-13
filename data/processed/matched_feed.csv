@@ -1,481 +1,481 @@
-record_id,brand,query,tier,reason,pred_master_id,score,gap,true_master_id,corruption,correct,tier_v1,tail_edit,canonical_id,is_duplicate
-INC0001,LG,50UL3QE,auto_match,ok,4437607,100.0,14.285714285714278,4437607.0,hyphen_to_space,True,auto_match,False,INC0001,False
-INC0002,PHILIPS,172B9T,auto_match,ok,2351996,100.0,16.666666666666657,2351996.0,duplicate_of_hyphen_to_space,True,auto_match,False,INC0002,False
-INC0003,PHILIPS,86BDL3152E,auto_match,ok,3417891,100.0,10.0,3417891.0,duplicate_of_brand_variant,True,auto_match,False,INC0003,False
-INC0004,LG,24B750,auto_match,ok,3531162,92.3076923076923,6.593406593406584,3531162.0,typo,True,auto_match,False,INC0004,False
-INC0005,LG,27BA650,auto_match,ok,3531160,100.0,14.285714285714278,3531160.0,hyphen_to_space,True,auto_match,False,INC0005,False
-INC0006,SHARP,PNM982,auto_match,ok,4480568,100.0,7.692307692307693,4480568.0,duplicate_of_retailer_words,True,auto_match,False,INC0006,False
-INC0007,VIEWSONIC,V20437,auto_match,ok,4015679,92.3076923076923,15.384615384615387,4015679.0,typo,True,auto_match,False,INC0007,False
-INC0008,I3,A4NT75,auto_match,ok,4510437,100.0,16.666666666666657,4510437.0,retailer_words,True,auto_match,False,INC0008,False
-INC0009,CLEAR TOUCH,7086X4,review,low_score,2406090,83.33333333333334,100.0,,not_in_master,False,review,False,,False
-INC0010,VIEWSONIC,IFP9851,auto_match,ok,4000245,100.0,14.285714285714278,4000245.0,hyphen_to_space,True,auto_match,False,INC0010,False
-INC0011,HORION,65M8A,auto_match,ok,4726114,100.0,20.0,4726114.0,lower,True,auto_match,False,INC0011,False
-INC0012,PLANAR,URP752YYYY,auto_match,ok,4481333,100.0,10.0,4481333.0,duplicate_of_retailer_words,True,auto_match,False,INC0012,False
-INC0013,VIVITEK,EK7577,review,low_score,4005746,83.33333333333334,100.0,,not_in_master,False,review,False,,False
-INC0014,BENQ,RE9804FV,auto_match,ok,3701877,100.0,5.882352941176478,3701877.0,hyphen_to_space,True,auto_match,False,INC0014,False
-INC0015,OPTOMA,363RK,review,ambiguous,3815169,90.9090909090909,0.0,3815169.0,typo,True,review,False,,False
-INC0016,NEWLINE,TT7524XXXXX,review,tail_variant,4498470,95.65217391304348,9.937888198757761,4498470.0,typo,True,auto_match,True,,False
-INC0017,BENQ,RE804FVT,review,size_conflict,3554628,94.11764705882352,0.0,3701882.0,duplicate_of_typo,False,review,False,,False
-INC0018,PHILIPS,75BDL4511D,auto_match,ok,2390629,100.0,10.0,2390629.0,lower,True,auto_match,False,INC0018,False
-INC0019,VIEWSONIC,IFP8634,auto_match,ok,4015680,100.0,14.285714285714278,4015680.0,hyphen_to_space,True,auto_match,False,INC0019,False
-INC0020,SAMSUNG,QB55B,auto_match,ok,2390704,100.0,9.090909090909093,2390704.0,duplicate_of_lower,True,auto_match,False,INC0020,False
-INC0021,NEWLINE,XRT6526,auto_match,ok,4593714,100.0,14.285714285714278,4593714.0,lower,True,auto_match,False,INC0021,False
-INC0022,PHILIPS,55BDL450D,review,ambiguous,2341021,94.73684210526316,0.0,2341021.0,typo,True,review,False,,False
-INC0023,PHILIPS,65BDL4650D,auto_match,ok,2494933,100.0,10.0,2494933.0,brand_variant,True,auto_match,False,INC0023,False
-INC0024,MAXHUB,UW05NA,auto_match,ok,2740378,92.3076923076923,100.0,2740378.0,duplicate_of_typo,True,auto_match,False,INC0024,False
-INC0025,BENQ,NE75001A,auto_match,ok,4517399,100.0,6.666666666666671,4517399.0,retailer_words,True,auto_match,False,INC0025,False
-INC0026,"IBOARD, STARBOARD",TECT32MAX,auto_match,ok,4481365,100.0,100.0,4481365.0,clean,True,auto_match,False,INC0026,False
-INC0027,DELL,P2425DE,auto_match,ok,3627020,100.0,7.692307692307693,3627020.0,retailer_words,True,auto_match,False,INC0027,False
-INC0028,LG,49UM5N,auto_match,ok,2494947,100.0,16.666666666666657,2494947.0,retailer_words,True,auto_match,False,INC0028,False
-INC0029,ACER,CB272D8,review,ambiguous,2357759,85.71428571428572,2.3809523809523796,,not_in_master,False,review,False,,False
-INC0030,LG,75UH7N,auto_match,ok,3813000,100.0,16.666666666666657,3813000.0,clean,True,auto_match,False,INC0030,False
-INC0031,VIEWSONIC,VA2714MH,auto_match,ok,3619574,100.0,12.5,3619574.0,brand_variant,True,auto_match,False,INC0031,False
-INC0032,PHILIPS,75BDL41520,review,ambiguous,4696714,90.0,0.0,,not_in_master,False,review,False,,False
-INC0033,LG,32BN88UK,auto_match,ok,3626843,100.0,6.666666666666671,3626843.0,brand_variant,True,auto_match,False,INC0033,False
-INC0034,PHILIPS,86BDL4150Q,auto_match,ok,4698174,100.0,10.0,4698174.0,brand_variant,True,auto_match,False,INC0034,False
-INC0035,PHILIPS,272S9J,auto_match,ok,2399124,100.0,100.0,2399124.0,clean,True,auto_match,False,INC0035,False
-INC0036,PLANAR,PZN315Q,auto_match,ok,4520418,93.33333333333333,100.0,4520418.0,duplicate_of_typo,True,auto_match,False,INC0261,True
-INC0037,LENOVO,A25160WX0,auto_match,ok,4586367,100.0,100.0,4586367.0,retailer_words,True,auto_match,False,INC0037,False
-INC0038,BENQ,NE75001D,auto_match,ok,4517402,100.0,6.666666666666671,4517402.0,clean,True,auto_match,False,INC0038,False
-INC0039,SAMSUNG,LH13QBCTBGBXA,review,tail_variant,4480880,96.2962962962963,7.407407407407419,4480880.0,duplicate_of_typo,True,auto_match,True,,False
-INC0040,SWEDX,UMX55K801,auto_match,ok,2683983,100.0,100.0,2683983.0,hyphen_to_space,True,auto_match,False,INC0040,False
-INC0041,SYNETECH,CESY2265982O,auto_match,ok,2401858,100.0,8.333333333333343,2401858.0,hyphen_to_space,True,auto_match,False,INC0041,False
-INC0042,BENQ,CP5505D,auto_match,ok,4529030,100.0,14.285714285714278,4529030.0,clean,True,auto_match,False,INC0042,False
-INC0043,WEONEX,WXWB08622H,auto_match,ok,3892614,100.0,10.0,3892614.0,duplicate_of_brand_variant,True,auto_match,False,INC0043,False
-INC0044,AHA,HYBRIDQ70138,review,low_score,4515853,91.66666666666666,100.0,,not_in_master,False,review,False,,False
-INC0045,BENQ,SL6504T,auto_match,ok,3798842,100.0,7.692307692307693,3798842.0,lower,True,auto_match,False,INC0045,False
-INC0046,BENQ,RM6505C,auto_match,ok,4514597,100.0,14.285714285714278,4514597.0,retailer_words,True,auto_match,False,INC0046,False
-INC0047,SAMSUNG,QM655,review,size_conflict,2349066,80.0,0.0,,not_in_master,False,review,False,,False
-INC0048,LG,27UP80B,auto_match,ok,2390586,100.0,14.285714285714278,2390586.0,clean,True,auto_match,False,INC0048,False
-INC0049,TADI,TADITOUCH398,auto_match,ok,4015923,100.0,8.333333333333343,4015923.0,hyphen_to_space,True,auto_match,False,INC0049,False
-INC0050,PLANAR,SLP65T,auto_match,ok,3722178,100.0,16.666666666666657,3722178.0,brand_variant,True,auto_match,False,INC0050,False
-INC0051,BENQ,RE8604B,auto_match,ok,3477643,100.0,6.666666666666671,3477643.0,lower,True,auto_match,False,INC0051,False
-INC0052,SHARP,MULTIYNCEA242WW,auto_match,ok,4020891,96.7741935483871,6.451612903225822,4020891.0,typo,True,auto_match,False,INC0052,False
-INC0053,NEWLINE,XRT5526,auto_match,ok,4593694,100.0,14.285714285714278,4593694.0,lower,True,auto_match,False,INC0053,False
-INC0054,LANIX,LX240,auto_match,ok,4005656,100.0,100.0,4005656.0,clean,True,auto_match,False,INC0054,False
-INC0055,BENQ,GL780,review,low_score,2352652,90.9090909090909,100.0,2352652.0,typo,True,review,False,,False
-INC0056,ASUS,PA278QV9,review,tail_variant,2354478,93.33333333333333,5.833333333333329,,not_in_master,False,auto_match,True,,False
-INC0057,DELL,P2425D2,review,tail_variant,3626867,92.3076923076923,6.593406593406584,,not_in_master,False,auto_match,True,,False
-INC0058,CLEVERTOUCH,CLEVERTOUCH75IMPACTPLUS2,review,ambiguous,2378340,100.0,4.166666666666657,2378340.0,brand_variant,True,review,False,,False
-INC0059,HORION,86M6APROV2,auto_match,ok,4529313,100.0,10.0,4529313.0,lower,True,auto_match,False,INC0059,False
-INC0060,I3TOUCH,I3TOUCHVONE7509AZAZHYPHENORBLANK,auto_match,ok,3798856,100.0,6.25,3798856.0,lower,True,auto_match,False,INC0060,False
-INC0061,BENQ,RE6505C,auto_match,ok,4623296,100.0,6.666666666666671,4623296.0,hyphen_to_space,True,auto_match,False,INC0061,False
-INC0062,BENQ,GW2485TC,auto_match,ok,2382263,100.0,12.5,2382263.0,brand_variant,True,auto_match,False,INC0062,False
-INC0063,AHA,HYBRIDQ7013B,auto_match,ok,4515853,100.0,8.333333333333343,4515853.0,duplicate_of_hyphen_to_space,True,auto_match,False,INC0063,False
-INC0064,TCL,PID65P46X,auto_match,ok,4497503,100.0,5.882352941176478,4497503.0,retailer_words,True,auto_match,False,INC0064,False
-INC0065,ASUS,PA27UCDMR,auto_match,ok,4517796,100.0,11.111111111111114,4517796.0,clean,True,auto_match,False,INC0065,False
-INC0066,PHILIPS,55BDL3510Q,auto_match,ok,2361438,100.0,10.0,2361438.0,lower,True,auto_match,False,INC0066,False
-INC0067,HUAWEI,IHB265S,auto_match,ok,4498532,100.0,14.285714285714278,4498532.0,retailer_words,True,auto_match,False,INC0067,False
-INC0068,SAMSUNG,LH55QMCEBGCXZ1,review,tail_variant,2507631,92.85714285714286,7.142857142857139,,not_in_master,False,auto_match,True,,False
-INC0069,SAMSUNG,QB85C,auto_match,ok,2631810,100.0,9.090909090909093,2631810.0,lower,True,auto_match,False,INC0069,False
-INC0070,DABLIU,E1LC86H8,auto_match,ok,2507837,94.11764705882352,11.764705882352942,2507837.0,duplicate_of_typo,True,auto_match,False,INC0135,True
-INC0071,NEWLINE,DSX756,review,tail_variant,4520698,92.3076923076923,15.384615384615387,4520698.0,typo,True,auto_match,True,,False
-INC0072,HISENSE,65VCB9AE,auto_match,ok,2515556,100.0,12.5,2515556.0,typo,True,auto_match,False,INC0072,False
-INC0073,ELO,ET152L,auto_match,ok,2396857,92.3076923076923,15.384615384615387,2396857.0,typo,True,auto_match,False,INC0073,False
-INC0074,VIVITEK,EK756I,auto_match,ok,3624415,100.0,16.666666666666657,3624415.0,hyphen_to_space,True,auto_match,False,INC0074,False
-INC0075,CLEVERTOUCH,86LITEBYCLEVERTOUCH,auto_match,ok,4726154,100.0,5.263157894736835,4726154.0,brand_variant,True,auto_match,False,INC0075,False
-INC0076,BENQ,RE7504FV9,review,tail_variant,3477621,94.11764705882352,5.228758169934636,,not_in_master,False,auto_match,True,,False
-INC0077,LG,55VL5J,review,tail_variant,2387697,92.3076923076923,8.974358974358964,2387697.0,typo,True,auto_match,True,,False
-INC0078,CLEVERTOUCH,CLEVERTOUCH75IMPACTPLUS2,review,ambiguous,2378340,100.0,4.166666666666657,2378340.0,duplicate_of_clean,True,review,False,,False
-INC0079,ASUS,VU27UCLZ,auto_match,ok,4726574,100.0,100.0,4726574.0,duplicate_of_retailer_words,True,auto_match,False,INC0079,False
-INC0080,HORION,86M6APROV2,auto_match,ok,4529313,100.0,10.0,4529313.0,duplicate_of_lower,True,auto_match,False,INC0059,True
-INC0081,ASUS,PA27USDW,auto_match,ok,4572934,100.0,12.5,4572934.0,clean,True,auto_match,False,INC0081,False
-INC0082,EMOTIONS,EMHP65AA27BDZ3571,review,tail_variant,4572871,94.11764705882352,100.0,,not_in_master,False,auto_match,True,,False
-INC0083,PHILIPS,24B2N21,auto_match,ok,4619154,100.0,12.5,4619154.0,lower,True,auto_match,False,INC0083,False
-INC0084,ADESA,AD6533,auto_match,ok,2608758,100.0,16.666666666666657,2608758.0,brand_variant,True,auto_match,False,INC0084,False
-INC0085,PHILIPS,65BDL6005X,auto_match,ok,2401883,100.0,20.0,2401883.0,lower,True,auto_match,False,INC0085,False
-INC0086,ADESA,AD6552W,auto_match,ok,3423287,100.0,14.285714285714278,3423287.0,retailer_words,True,auto_match,False,INC0086,False
-INC0087,HISENSE,75WR61DE,auto_match,ok,2515540,100.0,12.5,2515540.0,hyphen_to_space,True,auto_match,False,INC0087,False
-INC0088,VIEWSONIC,VS2050,review,size_conflict,3998239,92.3076923076923,0.0,4000283.0,typo,False,review,False,,False
-INC0089,HP,HPE24G5,auto_match,ok,2399345,100.0,14.285714285714278,2399345.0,hyphen_to_space,True,auto_match,False,INC0089,False
-INC0090,PHILIPS,75BDL20501,review,low_score,4729174,90.0,10.0,,not_in_master,False,review,False,,False
-INC0091,PHILIPS,23S7E,review,ambiguous,2353653,90.9090909090909,0.0,2353653.0,typo,True,review,False,,False
-INC0092,BENQ,RE8604FVE,auto_match,ok,3477656,100.0,5.882352941176478,3477656.0,hyphen_to_space,True,auto_match,False,INC0092,False
-INC0093,AE TOUCH TECHNOLOGIES,AES69,review,low_score,2400222,80.0,100.0,,not_in_master,False,review,False,,False
-INC0094,BENQ,RE7504AB,auto_match,ok,3845277,100.0,6.666666666666671,3845277.0,retailer_words,True,auto_match,False,INC0094,False
-INC0095,BENQ,RE7505E,auto_match,ok,4572809,100.0,6.666666666666671,4572809.0,duplicate_of_clean,True,auto_match,False,INC0095,False
-INC0096,DABLIU,E1ML156Y,auto_match,ok,4514132,100.0,12.5,4514132.0,brand_variant,True,auto_match,False,INC0096,False
-INC0097,MAXHUB,V5580,auto_match,ok,4725674,100.0,20.0,4725674.0,brand_variant,True,auto_match,False,INC0097,False
-INC0098,VIEWSONIC,VS20434,auto_match,ok,4000244,100.0,14.285714285714278,4000244.0,lower,True,auto_match,False,INC0098,False
-INC0099,PLANAR,SP65T,review,low_score,3722178,90.9090909090909,100.0,3722178.0,duplicate_of_typo,True,review,False,,False
-INC0100,VIEWSONIC,IN8621C2C,auto_match,ok,4481375,100.0,11.111111111111114,4481375.0,lower,True,auto_match,False,INC0100,False
-INC0101,ASUS,XG259CMSZ,auto_match,ok,3361104,100.0,22.222222222222214,3361104.0,lower,True,auto_match,False,INC0101,False
-INC0102,MAXHUB,ND86CMB,auto_match,ok,4514476,100.0,14.285714285714278,4514476.0,lower,True,auto_match,False,INC0102,False
-INC0103,MSI,PROMP273QPE2,auto_match,ok,3436227,100.0,9.090909090909093,3436227.0,clean,True,auto_match,False,INC0103,False
-INC0104,BENQ,RE6504FVD,auto_match,ok,3477639,100.0,5.882352941176478,3477639.0,retailer_words,True,auto_match,False,INC0104,False
-INC0105,SHARP,PNM862,auto_match,ok,4480567,100.0,7.692307692307693,4480567.0,brand_variant,True,auto_match,False,INC0105,False
-INC0106,VIVITEK,EK757I,auto_match,ok,4005746,100.0,16.666666666666657,4005746.0,lower,True,auto_match,False,INC0106,False
-INC0107,IMAGO,IMB86AIOSST,auto_match,ok,3418999,100.0,9.090909090909093,3418999.0,hyphen_to_space,True,auto_match,False,INC0107,False
-INC0108,DABLIU,DBLWEE8MB75N40T4K,auto_match,ok,2398506,100.0,5.882352941176478,2398506.0,brand_variant,True,auto_match,False,INC0108,False
-INC0109,PHILIPS,55BDL307X,review,ambiguous,2355325,94.73684210526316,0.0,2395718.0,typo,False,review,False,,False
-INC0110,TCL,PID32P20M,auto_match,ok,4520185,100.0,11.111111111111114,4520185.0,lower,True,auto_match,False,INC0110,False
-INC0111,SAMSUNG,QM3BT,review,low_score,2396028,90.9090909090909,100.0,2396028.0,typo,True,review,False,,False
-INC0112,PHILIPS,50BDL4150Q,auto_match,ok,4696674,100.0,10.0,4696674.0,clean,True,auto_match,False,INC0112,False
-INC0113,VIVITEK,B652IN,auto_match,ok,3361120,92.3076923076923,15.384615384615387,3361120.0,typo,True,auto_match,False,INC0113,False
-INC0114,NEWLINE,TT8624S,auto_match,ok,3705396,100.0,14.285714285714278,3705396.0,clean,True,auto_match,False,INC0114,False
-INC0115,CLEVERTOUCH,CLEVERTOUHX565,auto_match,ok,3706640,96.55172413793103,6.896551724137922,3706640.0,typo,True,auto_match,False,INC0115,False
-INC0116,AHA,HYBRI70L86B3A,auto_match,ok,4515612,96.2962962962963,7.407407407407419,4515612.0,typo,True,auto_match,False,INC0116,False
-INC0117,BENQ,SH5504T,auto_match,ok,3814668,100.0,7.692307692307693,3814668.0,clean,True,auto_match,False,INC0117,False
-INC0118,NEWLINE,TT8626QULT,auto_match,ok,4593734,100.0,10.0,4593734.0,clean,True,auto_match,False,INC0118,False
-INC0119,ACER,V247YBI,auto_match,ok,2371587,100.0,7.692307692307693,2371587.0,clean,True,auto_match,False,INC0119,False
-INC0120,HISENSE,100DM66GE,auto_match,ok,4586639,100.0,5.882352941176478,4586639.0,clean,True,auto_match,False,INC0120,False
-INC0121,LG,55UM5N,auto_match,ok,2494908,100.0,16.666666666666657,2494908.0,clean,True,auto_match,False,INC0121,False
-INC0122,SAMSUNG,LH65QBCEBGCXGO,auto_match,ok,2631781,100.0,7.142857142857139,2631781.0,lower,True,auto_match,False,INC0122,False
-INC0123,PHILIPS,65BDL3152E,auto_match,ok,3417892,100.0,10.0,3417892.0,duplicate_of_hyphen_to_space,True,auto_match,False,INC0123,False
-INC0124,LG,43UL3QE,auto_match,ok,4437606,100.0,14.285714285714278,4437606.0,brand_variant,True,auto_match,False,INC0124,False
-INC0125,CLEVERTOUCH,75LITEBYCLEVERTOUC7,review,tail_variant,4726134,94.73684210526316,5.26315789473685,,not_in_master,False,auto_match,True,,False
-INC0126,SAMSUNG,LH55QBCNBGCXGO,auto_match,ok,2633266,100.0,7.142857142857139,2633266.0,clean,True,auto_match,False,INC0126,False
-INC0127,NEWLINE,STV115XXXXXXXXXX,review,ambiguous,4724634,100.0,3.225806451612897,4724634.0,duplicate_of_clean,True,review,False,,False
-INC0128,BOXLIGHT,MIMIODISPLAYPRO754,auto_match,ok,2378341,100.0,5.555555555555557,2378341.0,retailer_words,True,auto_match,False,INC0128,False
-INC0129,PRESTIGIO SOLUTIONS,PSMB011P651,auto_match,ok,4528909,100.0,9.090909090909093,4528909.0,hyphen_to_space,True,auto_match,False,INC0129,False
-INC0130,MAXHUB,U8640,auto_match,ok,4498402,100.0,20.0,4498402.0,clean,True,auto_match,False,INC0130,False
-INC0131,HELGI,HX7520,auto_match,ok,4724694,100.0,16.666666666666657,4724694.0,brand_variant,True,auto_match,False,INC0131,False
-INC0132,TRIUMPH BOARD,TRIUMPHBOARD86IFPBLACKPRO,review,ambiguous,4576723,100.0,4.0,4576723.0,clean,True,review,False,,False
-INC0133,CLEVERTOUCH,CLEVERLIVE65CLPROSERIESXTR247COMMERCIALDISPLAY,review,ambiguous,3942850,100.0,2.173913043478265,3942850.0,hyphen_to_space,True,review,False,,False
-INC0134,BENQ,NE65001E,auto_match,ok,4517409,100.0,6.666666666666671,4517409.0,lower,True,auto_match,False,INC0134,False
-INC0135,DABLIU,E13LC86H8,auto_match,ok,2507837,100.0,11.111111111111114,2507837.0,lower,True,auto_match,False,INC0135,False
-INC0136,VIEWSONIC,VG2439SMH,auto_match,ok,2349022,100.0,22.222222222222214,2349022.0,clean,True,auto_match,False,INC0136,False
-INC0137,LG,75UH7Q,auto_match,ok,4520427,100.0,16.666666666666657,4520427.0,lower,True,auto_match,False,INC0137,False
-INC0138,HISENSE,32DM66G,auto_match,ok,4586381,100.0,14.285714285714278,4586381.0,retailer_words,True,auto_match,False,INC0138,False
-INC0139,CLEVERTOUCH,75IMPACTMAX,auto_match,ok,2397506,100.0,9.090909090909093,2397506.0,hyphen_to_space,True,auto_match,False,INC0139,False
-INC0140,VIEWSONIC,IFP86G9,review,low_score,2732803,85.71428571428572,5.714285714285722,,not_in_master,False,review,False,,False
-INC0141,VIEWSONIC,VS18993,auto_match,ok,2393805,100.0,14.285714285714278,2393805.0,hyphen_to_space,True,auto_match,False,INC0141,False
-INC0142,HAMLET,HM24JFVDR,auto_match,ok,3998551,100.0,11.111111111111114,3998551.0,lower,True,auto_match,False,INC0142,False
-INC0143,NEWLINE,STV115XXXXXXXXXX,review,ambiguous,4724634,100.0,3.225806451612897,4724634.0,brand_variant,True,review,False,,False
-INC0144,AOC,G2490,auto_match,ok,2365401,100.0,100.0,2365401.0,lower,True,auto_match,False,INC0144,False
-INC0145,LG,24BN55YP,auto_match,ok,2401257,100.0,12.5,2401257.0,hyphen_to_space,True,auto_match,False,INC0145,False
-INC0146,JANCIS,SLM0601,review,ambiguous,3942847,93.33333333333333,0.0,3942847.0,typo,True,review,False,,False
-INC0147,CLEVERTOUCH,IMPACTMAX265,auto_match,ok,3477790,100.0,8.333333333333343,3477790.0,brand_variant,True,auto_match,False,INC0147,False
-INC0148,HORION,65M6APRO,auto_match,ok,3722104,100.0,11.111111111111114,3722104.0,hyphen_to_space,True,auto_match,False,INC0148,False
-INC0149,ASUS,PA32D,auto_match,ok,2405023,100.0,16.666666666666657,2405023.0,duplicate_of_brand_variant,True,auto_match,False,INC0149,False
-INC0150,HP,HP514PN,auto_match,ok,4497658,100.0,14.285714285714278,4497658.0,clean,True,auto_match,False,INC0150,False
-INC0151,PHILIPS,42BDL5055P,auto_match,ok,2358018,100.0,100.0,2358018.0,clean,True,auto_match,False,INC0151,False
-INC0152,HELGI,HX7524,review,low_score,4724694,83.33333333333334,100.0,,not_in_master,False,review,False,,False
-INC0153,AOC,24B2XDA,auto_match,ok,2369688,100.0,23.07692307692308,2369688.0,duplicate_of_lower,True,auto_match,False,INC0153,False
-INC0154,VIEWSONIC,VS19365,auto_match,ok,2613985,100.0,14.285714285714278,2613985.0,clean,True,auto_match,False,INC0154,False
-INC0155,PHILIPS,50BDL4550D,auto_match,ok,2376062,100.0,10.0,2376062.0,hyphen_to_space,True,auto_match,False,INC0155,False
-INC0156,SAMSUNG,LH13QBCTBGBXZA,auto_match,ok,4480880,100.0,7.142857142857139,4480880.0,lower,True,auto_match,False,INC0156,False
-INC0157,TCL,PID32P60R,auto_match,ok,4520191,100.0,11.111111111111114,4520191.0,hyphen_to_space,True,auto_match,False,INC0157,False
-INC0158,PLANAR,SLP86,auto_match,ok,3722177,100.0,9.090909090909093,3722177.0,lower,True,auto_match,False,INC0158,False
-INC0159,CLEVERTOUCH,IMPACTLX265,review,ambiguous,4481089,95.65217391304348,4.743083003952577,4481089.0,typo,True,review,False,,False
-INC0160,IQTOUCH,LE075MDLE75LB75TE75TB75TR75QA75QN75HA75HN75,auto_match,ok,4429447,100.0,100.0,4429447.0,brand_variant,True,auto_match,False,INC0160,False
-INC0161,YEALINK,MEETINGDISPLAY86,auto_match,ok,4470520,100.0,6.25,4470520.0,brand_variant,True,auto_match,False,INC0161,False
-INC0162,LENOVO,E2428,auto_match,ok,2396739,100.0,20.0,2396739.0,hyphen_to_space,True,auto_match,False,INC0162,False
-INC0163,HORION,86P6A86CANBEANYALPHANUMERICCHARACTERSYMBOLORBLANK,review,ambiguous,4016305,100.0,4.081632653061234,4016305.0,clean,True,review,False,,False
-INC0164,PLANAR,SLP654,review,low_score,3722178,83.33333333333334,100.0,,not_in_master,False,review,False,,False
-INC0165,LG,27BA750,auto_match,ok,3531161,100.0,14.285714285714278,3531161.0,lower,True,auto_match,False,INC0165,False
-INC0166,SMART,GX186NV4,auto_match,ok,4015873,100.0,12.5,4015873.0,hyphen_to_space,True,auto_match,False,INC0166,False
-INC0167,MAXHUB,UW05NA,auto_match,ok,2740378,92.3076923076923,100.0,2740378.0,typo,True,auto_match,False,INC0024,True
-INC0168,BENQ,RE9803B,auto_match,ok,2406092,100.0,14.285714285714278,2406092.0,lower,True,auto_match,False,INC0168,False
-INC0169,BENQ,NE65001B,auto_match,ok,4517406,100.0,6.666666666666671,4517406.0,hyphen_to_space,True,auto_match,False,INC0169,False
-INC0170,VIEWSONIC,IFP55505,auto_match,ok,2406091,100.0,12.5,2406091.0,retailer_words,True,auto_match,False,INC0170,False
-INC0171,PHILIPS,50BDL6017P,auto_match,ok,4005984,100.0,10.0,4005984.0,brand_variant,True,auto_match,False,INC0171,False
-INC0172,SAMSUNG,QM50RB,auto_match,ok,2365393,100.0,9.090909090909093,2365393.0,retailer_words,True,auto_match,False,INC0172,False
-INC0173,SHARP,PNLA652,auto_match,ok,2650023,100.0,14.285714285714278,2650023.0,clean,True,auto_match,False,INC0173,False
-INC0174,I3-TECHNOLOGIES,I3TOUCHX398,auto_match,ok,3722022,100.0,9.090909090909093,3722022.0,clean,True,auto_match,False,INC0174,False
-INC0175,ACER,V277G,auto_match,ok,3619580,100.0,9.090909090909093,3619580.0,hyphen_to_space,True,auto_match,False,INC0175,False
-INC0176,PHILIPS,23B9T,review,low_score,2378187,90.9090909090909,10.909090909090907,2378187.0,typo,True,review,False,,False
-INC0177,BENQ,SL6504D,auto_match,ok,3798840,100.0,7.692307692307693,3798840.0,brand_variant,True,auto_match,False,INC0177,False
-INC0178,LG,65UL3J,auto_match,ok,2376300,100.0,16.666666666666657,2376300.0,brand_variant,True,auto_match,False,INC0178,False
-INC0179,SHARP,PNME552,auto_match,ok,2638629,100.0,7.692307692307693,2638629.0,lower,True,auto_match,False,INC0179,False
-INC0180,SAMSUNG,QB55B,auto_match,ok,2390704,100.0,9.090909090909093,2390704.0,clean,True,auto_match,False,INC0020,True
-INC0181,TCL,PID32P20M,auto_match,ok,4520185,100.0,11.111111111111114,4520185.0,duplicate_of_brand_variant,True,auto_match,False,INC0110,True
-INC0182,SHARP,PNLB653,auto_match,ok,4586805,100.0,14.285714285714278,4586805.0,hyphen_to_space,True,auto_match,False,INC0182,False
-INC0183,PHILIPS,75BDL2050A,auto_match,ok,4729174,100.0,10.0,4729174.0,retailer_words,True,auto_match,False,INC0183,False
-INC0184,ELO,ET1509L,auto_match,ok,2631802,100.0,14.285714285714278,2631802.0,retailer_words,True,auto_match,False,INC0184,False
-INC0185,PHILIPS,65BDL4512D,auto_match,ok,4670174,100.0,10.0,4670174.0,lower,True,auto_match,False,INC0185,False
-INC0186,PHILIPS,50BDL4050Q,auto_match,ok,3998796,100.0,10.0,3998796.0,clean,True,auto_match,False,INC0186,False
-INC0187,AOC,Q27E3UAM,auto_match,ok,2401670,100.0,14.285714285714278,2401670.0,clean,True,auto_match,False,INC0187,False
-INC0188,MAXHUB,V6580,auto_match,ok,4725694,100.0,20.0,4725694.0,brand_variant,True,auto_match,False,INC0188,False
-INC0189,SONY,FW43BZ35P,auto_match,ok,4511171,100.0,11.111111111111114,4511171.0,hyphen_to_space,True,auto_match,False,INC0189,False
-INC0190,A,55B95K,auto_match,ok,4586565,100.0,100.0,4586565.0,brand_variant,True,auto_match,False,INC0190,False
-INC0191,NEWLINE,TT6526Q,auto_match,ok,4586794,100.0,14.285714285714278,4586794.0,clean,True,auto_match,False,INC0191,False
-INC0192,PHILIPS,65BDL4550D,auto_match,ok,2377868,100.0,10.0,2377868.0,retailer_words,True,auto_match,False,INC0192,False
-INC0193,SHARP,PNE559,auto_match,ok,3998218,100.0,16.666666666666657,3998218.0,retailer_words,True,auto_match,False,INC0193,False
-INC0194,V7,IFP6503V7PRO,auto_match,ok,2732722,100.0,8.333333333333343,2732722.0,retailer_words,True,auto_match,False,INC0194,False
-INC0195,MAXHUB,V655T,auto_match,ok,3554648,100.0,20.0,3554648.0,hyphen_to_space,True,auto_match,False,INC0195,False
-INC0196,A,98W82B,auto_match,ok,4713714,100.0,16.666666666666657,4713714.0,brand_variant,True,auto_match,False,INC0196,False
-INC0197,AHA,HYBRID7L65B1,auto_match,ok,4515611,96.0,8.0,4515611.0,typo,True,auto_match,False,INC0197,False
-INC0198,PHILIPS,98BDL5050D,auto_match,ok,4499092,100.0,10.0,4499092.0,duplicate_of_retailer_words,True,auto_match,False,INC0198,False
-INC0199,ASUS,PA32D,auto_match,ok,2405023,100.0,16.666666666666657,2405023.0,lower,True,auto_match,False,INC0149,True
-INC0200,LENOVO,T27QS20,auto_match,ok,3624428,100.0,7.692307692307693,3624428.0,brand_variant,True,auto_match,False,INC0200,False
-INC0201,BENQ,SL8604D,auto_match,ok,4008619,100.0,7.692307692307693,4008619.0,clean,True,auto_match,False,INC0201,False
-INC0202,PHILIPS,279P1B,auto_match,ok,2397593,100.0,9.090909090909093,2397593.0,retailer_words,True,auto_match,False,INC0202,False
-INC0203,TRIUMPH BOARD,TRIUMPHBOARD65IFPBLACKG,review,ambiguous,4009045,100.0,4.347826086956516,4009045.0,brand_variant,True,review,False,,False
-INC0204,SAMSUNG,S27HG3109AZORBLANK,auto_match,ok,4611834,100.0,5.555555555555557,4611834.0,retailer_words,True,auto_match,False,INC0204,False
-INC0205,AOC,K27U3,auto_match,ok,4046699,100.0,100.0,4046699.0,clean,True,auto_match,False,INC0205,False
-INC0206,PHILIPS,86BDL3152E,auto_match,ok,3417891,100.0,10.0,3417891.0,retailer_words,True,auto_match,False,INC0003,True
-INC0207,PHILIPS,98BDL4650D,auto_match,ok,2679763,100.0,10.0,2679763.0,hyphen_to_space,True,auto_match,False,INC0207,False
-INC0208,VIEWSONIC,VX1654,auto_match,ok,3619467,100.0,14.285714285714278,3619467.0,clean,True,auto_match,False,INC0208,False
-INC0209,BENQ,SL8604K,auto_match,ok,4008620,100.0,7.692307692307693,4008620.0,brand_variant,True,auto_match,False,INC0209,False
-INC0210,CLEVERTOUCH,CLEVERTOUCH75PRIE,review,tail_variant,4718014,97.14285714285714,5.714285714285708,4718014.0,typo,True,auto_match,True,,False
-INC0211,PROWISE TOUCHSCREEN TEN G3,PW1170750003,auto_match,ok,3387761,100.0,8.333333333333343,3387761.0,lower,True,auto_match,False,INC0211,False
-INC0212,AHA,HYBRID70QD75A26,review,tail_variant,4515614,96.55172413793103,6.896551724137922,,not_in_master,False,auto_match,True,,False
-INC0213,ACER,CB342CRV,auto_match,ok,2382149,94.11764705882352,6.617647058823522,2382149.0,typo,True,auto_match,False,INC0213,False
-INC0214,BENQ,RE7504FV,auto_match,ok,3477621,100.0,5.882352941176478,3477621.0,brand_variant,True,auto_match,False,INC0214,False
-INC0215,VIEWSONIC,IN7521CXX,auto_match,ok,4481374,100.0,11.111111111111114,4481374.0,clean,True,auto_match,False,INC0215,False
-INC0216,CLEAR TOUCH,6086A,auto_match,ok,2510052,100.0,20.0,2510052.0,hyphen_to_space,True,auto_match,False,INC0216,False
-INC0217,DABLIU,L1R146A,auto_match,ok,4514135,100.0,14.285714285714278,4514135.0,hyphen_to_space,True,auto_match,False,INC0217,False
-INC0218,HORION,86K7A,auto_match,ok,4518560,100.0,20.0,4518560.0,brand_variant,True,auto_match,False,INC0218,False
-INC0219,SAMSUNG,LH24QBCEBGCXGO,auto_match,ok,2648747,100.0,7.142857142857139,2648747.0,hyphen_to_space,True,auto_match,False,INC0219,False
-INC0220,SHARP,PNLB753,auto_match,ok,4586804,100.0,14.285714285714278,4586804.0,retailer_words,True,auto_match,False,INC0220,False
-INC0221,LG,29WQ500,auto_match,ok,2393270,100.0,14.285714285714278,2393270.0,retailer_words,True,auto_match,False,INC0221,False
-INC0222,ACER,KA251Q,auto_match,ok,3388104,100.0,16.666666666666657,3388104.0,clean,True,auto_match,False,INC0222,False
-INC0223,HISENSE,65WE6GEA,auto_match,ok,4689394,100.0,100.0,4689394.0,lower,True,auto_match,False,INC0223,False
-INC0224,VIEWSONIC,VS2202,auto_match,ok,3557085,92.3076923076923,15.384615384615387,3557085.0,duplicate_of_typo,True,auto_match,False,INC0350,True
-INC0225,ELO,ET5053L,auto_match,ok,2375594,100.0,14.285714285714278,2375594.0,brand_variant,True,auto_match,False,INC0225,False
-INC0226,CLEVERTOUCH,CLEVERTOUCHMSERIES386,review,ambiguous,2697696,100.0,4.761904761904773,2697696.0,retailer_words,True,review,False,,False
-INC0227,PRESTIGIO SOLUTIONS,PSMB018R861,auto_match,ok,4616214,100.0,9.090909090909093,4616214.0,retailer_words,True,auto_match,False,INC0227,False
-INC0228,ASUS,MB16NCGJ,auto_match,ok,4498535,100.0,100.0,4498535.0,brand_variant,True,auto_match,False,INC0228,False
-INC0229,I3-TECHNOLOGIES,I3TOUCHX390,review,low_score,3722022,90.9090909090909,9.090909090909093,,not_in_master,False,review,False,,False
-INC0230,SAMSUNG,LH86WAFPLCXZA,auto_match,ok,4481026,96.2962962962963,7.407407407407419,4481026.0,typo,True,auto_match,False,INC0230,False
-INC0231,VIVITEK,BK752IT,auto_match,ok,3361122,100.0,14.285714285714278,3361122.0,lower,True,auto_match,False,INC0231,False
-INC0232,SONY,FW43BZ359,review,low_score,4511171,88.88888888888889,11.1111111111111,,not_in_master,False,review,False,,False
-INC0233,NEWLINE,XRT4326,auto_match,ok,4728954,100.0,100.0,4728954.0,clean,True,auto_match,False,INC0233,False
-INC0234,ELO,ET3203L,auto_match,ok,2367127,100.0,14.285714285714278,2367127.0,brand_variant,True,auto_match,False,INC0234,False
-INC0235,LG,65UH7Q,auto_match,ok,4519374,100.0,16.666666666666657,4519374.0,brand_variant,True,auto_match,False,INC0235,False
-INC0236,PLANAR,SLP55,auto_match,ok,3722075,100.0,9.090909090909093,3722075.0,hyphen_to_space,True,auto_match,False,INC0236,False
-INC0237,EMOTIONS,EMHP65AA2CV982,auto_match,ok,3425491,100.0,7.142857142857139,3425491.0,hyphen_to_space,True,auto_match,False,INC0237,False
-INC0238,TCL,PID32P60R,auto_match,ok,4520191,100.0,11.111111111111114,4520191.0,duplicate_of_clean,True,auto_match,False,INC0157,True
-INC0239,NEWLINE,STV98XXXXXXXXX,review,ambiguous,3798709,100.0,3.448275862068968,3798709.0,retailer_words,True,review,False,,False
-INC0240,SONY,FW65BZ35P,auto_match,ok,4510459,100.0,11.111111111111114,4510459.0,duplicate_of_lower,True,auto_match,False,INC0240,False
-INC0241,LG,17MT707,review,tail_variant,3892572,92.3076923076923,100.0,,not_in_master,False,auto_match,True,,False
-INC0242,PROWISE TOUCHSCREEN TEN G3,PW1170980003,auto_match,ok,3436350,100.0,8.333333333333343,3436350.0,lower,True,auto_match,False,INC0242,False
-INC0243,ASUS,PA32QCVK,auto_match,ok,4005897,100.0,20.0,4005897.0,typo,True,auto_match,False,INC0243,False
-INC0244,LENOVO,E2440,auto_match,ok,4016384,100.0,20.0,4016384.0,hyphen_to_space,True,auto_match,False,INC0244,False
-INC0245,PLANAR,VM55MXM2,auto_match,ok,2386148,100.0,100.0,2386148.0,lower,True,auto_match,False,INC0245,False
-INC0246,VIEWSONIC,VS18692,review,ambiguous,2377992,85.71428571428572,0.0,,not_in_master,False,review,False,,False
-INC0247,CLEAR TOUCH,7086XT,auto_match,ok,2406090,100.0,16.666666666666657,2406090.0,clean,True,auto_match,False,INC0247,False
-INC0248,LENOVO,E2240,auto_match,ok,4049676,100.0,20.0,4049676.0,clean,True,auto_match,False,INC0248,False
-INC0249,AOC,Q27P2Q,auto_match,ok,2380644,100.0,16.666666666666657,2380644.0,retailer_words,True,auto_match,False,INC0249,False
-INC0250,MAXHUB,UG86MA,auto_match,ok,4012740,100.0,100.0,4012740.0,duplicate_of_brand_variant,True,auto_match,False,INC0250,False
-INC0251,HISENSE,86DM6,auto_match,ok,2765436,100.0,16.666666666666657,2765436.0,typo,True,auto_match,False,INC0251,False
-INC0252,ASROCK,CL27FFA,auto_match,ok,4437618,100.0,6.666666666666671,4437618.0,retailer_words,True,auto_match,False,INC0252,False
-INC0253,NEWLINE,TT7523C,auto_match,ok,3398259,100.0,12.5,3398259.0,typo,True,auto_match,False,INC0253,False
-INC0254,ACER,MK221QC,auto_match,ok,4005741,100.0,23.07692307692308,4005741.0,clean,True,auto_match,False,INC0254,False
-INC0255,TRAULX,TX65P,auto_match,ok,3554020,100.0,20.0,3554020.0,lower,True,auto_match,False,INC0255,False
-INC0256,TRIUMPH BOARD,TRIUMPHBOARD98IFPBLACKPRO,review,ambiguous,4517798,100.0,4.0,4517798.0,hyphen_to_space,True,review,False,,False
-INC0257,SHARP,PNE439,auto_match,ok,3891926,100.0,16.666666666666657,3891926.0,lower,True,auto_match,False,INC0257,False
-INC0258,SONY,FW85BZ406,review,low_score,4510599,88.88888888888889,11.1111111111111,,not_in_master,False,review,False,,False
-INC0259,HP,HPENGAGE14,review,ambiguous,2369787,100.0,4.761904761904773,2369787.0,hyphen_to_space,True,review,False,,False
-INC0260,SAMSUNG,QB75BN,auto_match,ok,2396894,100.0,16.666666666666657,2396894.0,retailer_words,True,auto_match,False,INC0260,False
-INC0261,PLANAR,PZN3815Q,auto_match,ok,4520418,100.0,100.0,4520418.0,lower,True,auto_match,False,INC0261,False
-INC0262,CLEVERTOUCH,CLEVERTOUCHIMPACT65,auto_match,ok,2347835,100.0,5.263157894736835,2347835.0,hyphen_to_space,True,auto_match,False,INC0262,False
-INC0263,BENQ,RE7504D,auto_match,ok,3477614,100.0,6.666666666666671,3477614.0,clean,True,auto_match,False,INC0263,False
-INC0264,I3CONNECT,A4NT55,auto_match,ok,4616754,100.0,100.0,4616754.0,retailer_words,True,auto_match,False,INC0264,False
-INC0265,RICOH,RICOHINTERACTIVEWHITEBOARDA8610,review,ambiguous,3555515,100.0,3.225806451612897,3555515.0,lower,True,review,False,,False
-INC0266,BENQ,RE6504FVE,auto_match,ok,3477640,100.0,5.882352941176478,3477640.0,retailer_words,True,auto_match,False,INC0266,False
-INC0267,PHILIPS,75BL4152E,auto_match,ok,3417504,94.73684210526316,10.5263157894737,3417504.0,typo,True,auto_match,False,INC0267,False
-INC0268,BENQ,PD2770U,auto_match,ok,4512658,100.0,14.285714285714278,4512658.0,hyphen_to_space,True,auto_match,False,INC0268,False
-INC0269,AE TOUCH TECHNOLOGIES,AES65,auto_match,ok,2400222,100.0,20.0,2400222.0,hyphen_to_space,True,auto_match,False,INC0269,False
-INC0270,ELO,ET1304LS,auto_match,ok,3550215,100.0,5.882352941176478,3550215.0,retailer_words,True,auto_match,False,INC0270,False
-INC0271,PHILIPS,65BDL6017P,auto_match,ok,4008533,100.0,10.0,4008533.0,clean,True,auto_match,False,INC0271,False
-INC0272,ACER,CBA242YV,auto_match,ok,2353657,100.0,6.666666666666671,2353657.0,clean,True,auto_match,False,INC0272,False
-INC0273,SAMSUNG,QB50B,auto_match,ok,2390702,100.0,9.090909090909093,2390702.0,retailer_words,True,auto_match,False,INC0273,False
-INC0274,BENQ,RE7504FVB,auto_match,ok,3477622,100.0,5.882352941176478,3477622.0,clean,True,auto_match,False,INC0274,False
-INC0275,BENQ,RE7505AH,auto_match,ok,4586214,100.0,12.5,4586214.0,brand_variant,True,auto_match,False,INC0275,False
-INC0276,VIEWSONIC,VS19763,auto_match,ok,2732801,100.0,14.285714285714278,2732801.0,brand_variant,True,auto_match,False,INC0276,False
-INC0277,SHARP,PNP656,auto_match,ok,3891942,100.0,16.666666666666657,3891942.0,retailer_words,True,auto_match,False,INC0277,False
-INC0278,HUAWEI,IHK375S,auto_match,ok,4612934,100.0,100.0,4612934.0,typo,True,auto_match,False,INC0278,False
-INC0279,V7,IFP8603V7PRO,auto_match,ok,2732692,100.0,8.333333333333343,2732692.0,brand_variant,True,auto_match,False,INC0279,False
-INC0280,BENQ,RE9805AC3,auto_match,ok,4731477,100.0,5.882352941176478,4731477.0,hyphen_to_space,True,auto_match,False,INC0280,False
-INC0281,SHARP,MULTISYNCEA241W,review,ambiguous,4020890,100.0,3.225806451612897,4020890.0,brand_variant,True,review,False,,False
-INC0282,VIEWSONIC,VS20395,auto_match,ok,3892665,100.0,14.285714285714278,3892665.0,clean,True,auto_match,False,INC0282,False
-INC0283,ONESCREEN,CORE86,auto_match,ok,4439363,100.0,16.666666666666657,4439363.0,hyphen_to_space,True,auto_match,False,INC0283,False
-INC0284,EMOTIONS,EMHP75AA2CV982,auto_match,ok,3436182,100.0,7.142857142857139,3436182.0,clean,True,auto_match,False,INC0284,False
-INC0285,BENQ,RE9804FVT,auto_match,ok,3701882,100.0,5.882352941176478,3701882.0,hyphen_to_space,True,auto_match,False,INC0285,False
-INC0286,VIVITEK,B863I,review,low_score,4012733,90.9090909090909,100.0,4012733.0,typo,True,review,False,,False
-INC0287,ELO,E3204L,auto_match,ok,3360619,92.3076923076923,15.384615384615387,3360619.0,typo,True,auto_match,False,INC0287,False
-INC0288,PHILIPS,98BDL5050D,auto_match,ok,4499092,100.0,10.0,4499092.0,retailer_words,True,auto_match,False,INC0198,True
-INC0289,BENQ,GW24907,review,ambiguous,3360538,92.3076923076923,0.0,,not_in_master,False,review,False,,False
-INC0290,BENQ,RE750C,review,ambiguous,2398261,92.3076923076923,0.0,2398261.0,typo,True,review,False,,False
-INC0291,TCL,PID32P38M,auto_match,ok,4520187,100.0,11.111111111111114,4520187.0,retailer_words,True,auto_match,False,INC0291,False
-INC0292,SAMSUNG,LH50QBREBGCXZA,auto_match,ok,2364777,100.0,7.142857142857139,2364777.0,lower,True,auto_match,False,INC0292,False
-INC0293,SYNETECH,G7576,auto_match,ok,4576922,100.0,100.0,4576922.0,clean,True,auto_match,False,INC0293,False
-INC0294,HISENSE,55DM66G,auto_match,ok,4595614,100.0,14.285714285714278,4595614.0,clean,True,auto_match,False,INC0294,False
-INC0295,PLANAR,SLP43T,auto_match,ok,3721943,100.0,9.090909090909093,3721943.0,lower,True,auto_match,False,INC0295,False
-INC0296,WEONEX,WXWB08622H,auto_match,ok,3892614,100.0,10.0,3892614.0,retailer_words,True,auto_match,False,INC0043,True
-INC0297,PHILIPS,242B1TC,auto_match,ok,2371588,100.0,14.285714285714278,2371588.0,brand_variant,True,auto_match,False,INC0297,False
-INC0298,ACER,V277K1,review,ambiguous,4437497,92.3076923076923,1.3986013986014,4437497.0,typo,True,review,False,,False
-INC0299,PLANAR,URP652EROT,auto_match,ok,4481335,100.0,10.0,4481335.0,hyphen_to_space,True,auto_match,False,INC0299,False
-INC0300,PLANAR,URP752YYY5,review,low_score,4481333,90.0,10.0,,not_in_master,False,review,False,,False
-INC0301,SWEDX,UMX55K81,review,tail_variant,2683983,94.11764705882352,100.0,2683983.0,duplicate_of_typo,True,auto_match,True,,False
-INC0302,ACER,KA272,auto_match,ok,3629529,100.0,100.0,3629529.0,lower,True,auto_match,False,INC0302,False
-INC0303,PROMETHEAN,AP10B75,auto_match,ok,3813041,100.0,14.285714285714278,3813041.0,clean,True,auto_match,False,INC0303,False
-INC0304,PHILIPS,65BDL3152E,auto_match,ok,3417892,100.0,10.0,3417892.0,clean,True,auto_match,False,INC0123,True
-INC0305,SONY,FW65BZ35P,auto_match,ok,4510459,100.0,11.111111111111114,4510459.0,hyphen_to_space,True,auto_match,False,INC0240,True
-INC0306,ACER,V247Q,review,ambiguous,2382376,90.9090909090909,0.0,2398326.0,typo,False,review,False,,False
-INC0307,PHILIPS,55BDL3650Q,review,ambiguous,2448376,100.0,4.761904761904773,2448376.0,lower,True,review,False,,False
-INC0308,BENQ,RE8604D,auto_match,ok,3477645,100.0,6.666666666666671,3477645.0,lower,True,auto_match,False,INC0308,False
-INC0309,LOEWE,STELLAR77,escalate,unknown_brand,,0.0,,4520178.0,hyphen_to_space,False,escalate,False,,False
-INC0310,BENQ,BL2490C,auto_match,ok,4481299,100.0,6.666666666666671,4481299.0,brand_variant,True,auto_match,False,INC0310,False
-INC0311,NEWLINE,TT7526Q,auto_match,ok,4586793,100.0,14.285714285714278,4586793.0,retailer_words,True,auto_match,False,INC0311,False
-INC0312,HP,HPSERIES5PRO527PM,auto_match,ok,3543841,100.0,5.882352941176478,3543841.0,lower,True,auto_match,False,INC0312,False
-INC0313,NEWLINE,STV11524PLUS,auto_match,ok,4012675,100.0,8.333333333333343,4012675.0,lower,True,auto_match,False,INC0313,False
-INC0314,MAXHUB,V7550,auto_match,ok,3554645,100.0,20.0,3554645.0,lower,True,auto_match,False,INC0314,False
-INC0315,"INGSCREEN, AVACOM",IS5518PRO,auto_match,ok,3891890,100.0,100.0,3891890.0,lower,True,auto_match,False,INC0315,False
-INC0316,PLANAR,PVE27F,auto_match,ok,4743234,100.0,16.666666666666657,4743234.0,brand_variant,True,auto_match,False,INC0316,False
-INC0317,SMART,SBIDMX275PV5,review,ambiguous,3417952,100.0,4.347826086956516,3417952.0,brand_variant,True,review,False,,False
-INC0318,VIEWSONIC,VG24511B,auto_match,ok,4020703,100.0,12.5,4020703.0,brand_variant,True,auto_match,False,INC0318,False
-INC0319,CLEVERTOUCH,CLEVERTOUCH86IMPACTPLUS2CLEVERTOUCH86UXPRO2,auto_match,ok,2378337,100.0,9.302325581395337,2378337.0,lower,True,auto_match,False,INC0319,False
-INC0320,ACER,MK221QC,auto_match,ok,4005741,100.0,23.07692307692308,4005741.0,duplicate_of_brand_variant,True,auto_match,False,INC0254,True
-INC0321,PHILIPS,243B90,review,low_score,2353093,90.9090909090909,7.575757575757564,,not_in_master,False,review,False,,False
-INC0322,ACER,CB342CURA,auto_match,ok,4481482,100.0,5.882352941176478,4481482.0,brand_variant,True,auto_match,False,INC0322,False
-INC0323,JANCIS,SLM06505,review,low_score,3942847,87.5,12.5,,not_in_master,False,review,False,,False
-INC0324,DELL,P6524QTT,auto_match,ok,2407041,100.0,12.5,2407041.0,lower,True,auto_match,False,INC0324,False
-INC0325,SHARP,PNME502,auto_match,ok,2668044,100.0,7.692307692307693,2668044.0,brand_variant,True,auto_match,False,INC0325,False
-INC0326,ORBYS,TS1375,auto_match,ok,4020765,100.0,16.666666666666657,4020765.0,hyphen_to_space,True,auto_match,False,INC0326,False
-INC0327,CLEVERTOUCH,IMPACTLUX265INCH,auto_match,ok,3627167,100.0,6.25,3627167.0,hyphen_to_space,True,auto_match,False,INC0327,False
-INC0328,DELL,E2726HM,auto_match,ok,4727874,100.0,6.666666666666671,4727874.0,brand_variant,True,auto_match,False,INC0328,False
-INC0329,SAMSUNG,LH50QBCEBGCXZA,auto_match,ok,2631779,100.0,7.142857142857139,2631779.0,retailer_words,True,auto_match,False,INC0329,False
-INC0330,VIEWSONIC,VG3457CV,auto_match,ok,3554018,100.0,20.0,3554018.0,lower,True,auto_match,False,INC0330,False
-INC0331,BENQ,GW2490L,auto_match,ok,2839004,100.0,6.666666666666671,2839004.0,retailer_words,True,auto_match,False,INC0331,False
-INC0332,EURODIDACTICA,EURODIDACTICAIM65A,auto_match,ok,3629696,100.0,100.0,3629696.0,retailer_words,True,auto_match,False,INC0332,False
-INC0333,PROWISE,PW1190650001,auto_match,ok,4517829,100.0,8.333333333333343,4517829.0,duplicate_of_clean,True,auto_match,False,INC0333,False
-INC0334,OPTOMA,GBLGRK,auto_match,ok,4510240,100.0,16.666666666666657,4510240.0,brand_variant,True,auto_match,False,INC0334,False
-INC0335,HORION,65P6A65CANBEANYALPHANUMERICCHARATERSYMBOLORBLANK,review,ambiguous,4016303,98.96907216494846,4.123711340206199,4016303.0,typo,True,review,False,,False
-INC0336,ACER,CB272D6,auto_match,ok,2357759,100.0,14.285714285714278,2357759.0,hyphen_to_space,True,auto_match,False,INC0336,False
-INC0337,BENQ,SL430D,review,tail_variant,3798658,92.3076923076923,8.974358974358964,3798658.0,typo,True,auto_match,True,,False
-INC0338,LG,17MT0,review,low_score,3892572,90.9090909090909,100.0,3892572.0,typo,True,review,False,,False
-INC0339,NEWLINE,T8624ZPRO,auto_match,ok,3627015,94.73684210526316,10.5263157894737,3627015.0,typo,True,auto_match,False,INC0339,False
-INC0340,SAMSUNG,W65FX,review,ambiguous,4481388,90.9090909090909,0.0,4518040.0,typo,False,review,False,,False
-INC0341,SAMSUNG,QM55B,auto_match,ok,2390706,100.0,9.090909090909093,2390706.0,hyphen_to_space,True,auto_match,False,INC0341,False
-INC0342,DELL,E2020H,auto_match,ok,2346783,100.0,16.666666666666657,2346783.0,hyphen_to_space,True,auto_match,False,INC0342,False
-INC0343,BENQ,RP6504,auto_match,ok,2732217,100.0,16.666666666666657,2732217.0,clean,True,auto_match,False,INC0343,False
-INC0344,PHILIPS,75BDL4050Q,auto_match,ok,4497686,100.0,10.0,4497686.0,hyphen_to_space,True,auto_match,False,INC0344,False
-INC0345,AOC,24B2XDA,auto_match,ok,2369688,100.0,23.07692307692308,2369688.0,retailer_words,True,auto_match,False,INC0153,True
-INC0346,MAXHUB,UG86MA,auto_match,ok,4012740,100.0,100.0,4012740.0,brand_variant,True,auto_match,False,INC0250,True
-INC0347,BENQ,SH6504C,auto_match,ok,3814671,100.0,7.692307692307693,3814671.0,retailer_words,True,auto_match,False,INC0347,False
-INC0348,SAMSUNG,LH55QMCEBGCXZA,auto_match,ok,2507631,100.0,7.142857142857139,2507631.0,lower,True,auto_match,False,INC0348,False
-INC0349,BENQ,NE650014,review,tail_variant,4517404,93.33333333333333,5.833333333333329,,not_in_master,False,auto_match,True,,False
-INC0350,VIEWSONIC,VS20202,auto_match,ok,3557085,100.0,14.285714285714278,3557085.0,hyphen_to_space,True,auto_match,False,INC0350,False
-INC0351,BOXLIGHT,MIMIOISPLAYPRO654,auto_match,ok,2378582,97.14285714285714,5.714285714285708,2378582.0,typo,True,auto_match,False,INC0351,False
-INC0352,SONY,FW43BZ30P,auto_match,ok,4511297,100.0,11.111111111111114,4511297.0,retailer_words,True,auto_match,False,INC0352,False
-INC0353,CLEVERTOUCH,CLEVERTOUCH65CORE,auto_match,ok,4656914,100.0,5.882352941176478,4656914.0,hyphen_to_space,True,auto_match,False,INC0353,False
-INC0354,BENQ,RE7504FB,auto_match,ok,3477617,100.0,5.882352941176478,3477617.0,hyphen_to_space,True,auto_match,False,INC0354,False
-INC0355,MAXHUB,ND43CMB,auto_match,ok,4514478,100.0,100.0,4514478.0,clean,True,auto_match,False,INC0355,False
-INC0356,BENQ,SH7504T,auto_match,ok,3814662,100.0,7.692307692307693,3814662.0,retailer_words,True,auto_match,False,INC0356,False
-INC0357,ADVANTOUCH,NX11OVW800Q65,auto_match,ok,4437485,100.0,7.692307692307693,4437485.0,lower,True,auto_match,False,INC0357,False
-INC0358,SONY,FW50BZ35P,auto_match,ok,4511172,100.0,11.111111111111114,4511172.0,lower,True,auto_match,False,INC0358,False
-INC0359,HISENSE,86DM6,auto_match,ok,2765436,100.0,16.666666666666657,2765436.0,duplicate_of_retailer_words,True,auto_match,False,INC0251,True
-INC0360,MSI,MODERNMD2712P1,review,tail_variant,2636071,96.2962962962963,7.407407407407419,,not_in_master,False,auto_match,True,,False
-INC0361,DABLIU,DBLWEE86540T4K,auto_match,ok,2350131,100.0,7.142857142857139,2350131.0,brand_variant,True,auto_match,False,INC0361,False
-INC0362,BENQ,SL6504K,auto_match,ok,3798841,100.0,7.692307692307693,3798841.0,lower,True,auto_match,False,INC0362,False
-INC0363,LG,27BP45YP,auto_match,ok,2401258,100.0,12.5,2401258.0,hyphen_to_space,True,auto_match,False,INC0363,False
-INC0364,PLANAR,URP752YYYY,auto_match,ok,4481333,100.0,10.0,4481333.0,hyphen_to_space,True,auto_match,False,INC0012,True
-INC0365,SONY,FW75BZ35P,auto_match,ok,4510596,100.0,11.111111111111114,4510596.0,retailer_words,True,auto_match,False,INC0365,False
-INC0366,PHILIPS,27E2F7901D,auto_match,ok,4596074,100.0,5.263157894736835,4596074.0,brand_variant,True,auto_match,False,INC0366,False
-INC0367,BENQ,RE860B,review,ambiguous,2369699,92.3076923076923,0.0,4623335.0,typo,False,review,False,,False
-INC0368,TADI,TADITOUCH365,auto_match,ok,4015921,100.0,8.333333333333343,4015921.0,lower,True,auto_match,False,INC0368,False
-INC0369,ADVANTOUCH,NX11OVW800Q86,auto_match,ok,4437486,100.0,7.692307692307693,4437486.0,clean,True,auto_match,False,INC0369,False
-INC0370,BENQ,RE8603AD,auto_match,ok,2635907,100.0,6.666666666666671,2635907.0,retailer_words,True,auto_match,False,INC0370,False
-INC0371,VIEWSONIC,VS20065,auto_match,ok,3542669,100.0,14.285714285714278,3542669.0,hyphen_to_space,True,auto_match,False,INC0371,False
-INC0372,SHARP,PLB753,auto_match,ok,4586804,92.3076923076923,15.384615384615387,4586804.0,duplicate_of_typo,True,auto_match,False,INC0220,True
-INC0373,BENQ,RE7504FT,auto_match,ok,3554619,100.0,5.882352941176478,3554619.0,retailer_words,True,auto_match,False,INC0373,False
-INC0374,PHILIPS,55BDL32077,review,low_score,2395718,90.0,10.0,,not_in_master,False,review,False,,False
-INC0375,ASUS,PA278QVP,auto_match,ok,2354478,100.0,5.882352941176478,2354478.0,retailer_words,True,auto_match,False,INC0375,False
-INC0376,I3-TECHNOLOGIES,I3TOUCHX365,auto_match,ok,3531028,100.0,9.090909090909093,3531028.0,hyphen_to_space,True,auto_match,False,INC0376,False
-INC0377,LENOVO,A21238FT0,auto_match,ok,2374763,100.0,11.111111111111114,2374763.0,brand_variant,True,auto_match,False,INC0377,False
-INC0378,ACER,UT242YB,auto_match,ok,2406930,100.0,7.692307692307693,2406930.0,clean,True,auto_match,False,INC0378,False
-INC0379,LG,65UM5N,auto_match,ok,2494909,100.0,16.666666666666657,2494909.0,clean,True,auto_match,False,INC0379,False
-INC0380,PHILIPS,43BDL2050A,auto_match,ok,4587245,100.0,20.0,4587245.0,clean,True,auto_match,False,INC0380,False
-INC0381,LG,65UP5Q,auto_match,ok,4005965,100.0,16.666666666666657,4005965.0,hyphen_to_space,True,auto_match,False,INC0381,False
-INC0382,VIEWSONIC,IFP6541,auto_match,ok,4518563,100.0,12.5,4518563.0,lower,True,auto_match,False,INC0382,False
-INC0383,LENOVO,A2235QT0,auto_match,ok,2399493,94.11764705882352,11.764705882352942,2399493.0,typo,True,auto_match,False,INC0383,False
-INC0384,SCEPTRE,E245B1653PT,auto_match,ok,2359684,100.0,100.0,2359684.0,retailer_words,True,auto_match,False,INC0384,False
-INC0385,LG,24BN55Y3,review,ambiguous,2358116,87.5,0.0,,not_in_master,False,review,False,,False
-INC0386,AHA,HYBRID70QD75A2A,auto_match,ok,4515614,100.0,6.666666666666671,4515614.0,clean,True,auto_match,False,INC0386,False
-INC0387,LG,65UL3J0,review,tail_variant,2376300,92.3076923076923,15.384615384615387,,not_in_master,False,auto_match,True,,False
-INC0388,PLANAR,URW105EROT,auto_match,ok,2635698,100.0,25.0,2635698.0,lower,True,auto_match,False,INC0388,False
-INC0389,LG,55UH7Q,auto_match,ok,4499036,100.0,16.666666666666657,4499036.0,retailer_words,True,auto_match,False,INC0389,False
-INC0390,SONY,FW75BZ40P,auto_match,ok,4510598,100.0,11.111111111111114,4510598.0,clean,True,auto_match,False,INC0390,False
-INC0391,NEWLINE,TT8623QAS,auto_match,ok,2636132,100.0,11.111111111111114,2636132.0,brand_variant,True,auto_match,False,INC0391,False
-INC0392,MAXHUB,ND75CM7,review,low_score,4514474,85.71428571428572,100.0,,not_in_master,False,review,False,,False
-INC0393,PHILIPS,75BDL351Q,review,tail_variant,2402954,94.73684210526316,10.5263157894737,2402954.0,typo,True,auto_match,True,,False
-INC0394,SHARP,PLA752,auto_match,ok,2650024,92.3076923076923,15.384615384615387,2650024.0,typo,True,auto_match,False,INC0394,False
-INC0395,EMOTIONS,EMHP65AA27BDZ3576,auto_match,ok,4572871,100.0,100.0,4572871.0,brand_variant,True,auto_match,False,INC0395,False
-INC0396,VIEWSONIC,VS18697,auto_match,ok,2377992,100.0,14.285714285714278,2377992.0,lower,True,auto_match,False,INC0396,False
-INC0397,ACER,V27G,review,low_score,3619580,88.88888888888889,8.888888888888886,3619580.0,duplicate_of_typo,True,review,False,,False
-INC0398,ASUS,VA2DQG,review,ambiguous,2359678,92.3076923076923,0.0,2359678.0,typo,True,review,False,,False
-INC0399,NEWLINE,TT862Q,review,tail_variant,4586827,92.3076923076923,12.307692307692307,4586827.0,typo,True,auto_match,True,,False
-INC0400,PHILIPS,279P1B,auto_match,ok,2397593,100.0,9.090909090909093,2397593.0,duplicate_of_hyphen_to_space,True,auto_match,False,INC0202,True
-INC0401,VIEWSONIC,VS2828,auto_match,ok,4481376,92.3076923076923,15.384615384615387,4481376.0,typo,True,auto_match,False,INC0401,False
-INC0402,SONY,FW85Z40P,auto_match,ok,4510599,94.11764705882352,11.764705882352942,4510599.0,typo,True,auto_match,False,INC0402,False
-INC0403,AHA,HYBRIDQ8113A,auto_match,ok,4515483,100.0,8.333333333333343,4515483.0,brand_variant,True,auto_match,False,INC0403,False
-INC0404,I3TOUCH,I3TOUCHVONE7509AZAZHYPHENORBLANK,auto_match,ok,3798856,100.0,6.25,3798856.0,duplicate_of_lower,True,auto_match,False,INC0060,True
-INC0405,PHILIPS,75BDL4512D,auto_match,ok,4670194,100.0,10.0,4670194.0,brand_variant,True,auto_match,False,INC0405,False
-INC0406,HISENSE,86X3EE,auto_match,ok,3531127,100.0,100.0,3531127.0,lower,True,auto_match,False,INC0406,False
-INC0407,HISENSE,86DM66G,auto_match,ok,4595654,100.0,14.285714285714278,4595654.0,retailer_words,True,auto_match,False,INC0407,False
-INC0408,KOORUI,27N5CA,auto_match,ok,2683753,100.0,16.666666666666657,2683753.0,lower,True,auto_match,False,INC0408,False
-INC0409,ADESA,AD6552W,auto_match,ok,3423287,100.0,14.285714285714278,3423287.0,duplicate_of_retailer_words,True,auto_match,False,INC0086,True
-INC0410,SICOMPUTER,SCENANI24,auto_match,ok,2370178,100.0,11.111111111111114,2370178.0,retailer_words,True,auto_match,False,INC0410,False
-INC0411,LG,55VSM5J,auto_match,ok,2382369,100.0,7.692307692307693,2382369.0,hyphen_to_space,True,auto_match,False,INC0411,False
-INC0412,SAMSUNG,WE65FX,auto_match,ok,4481388,100.0,16.666666666666657,4481388.0,lower,True,auto_match,False,INC0412,False
-INC0413,HISENSE,55GM5,auto_match,ok,2740376,100.0,20.0,2740376.0,lower,True,auto_match,False,INC0413,False
-INC0414,NEWLINE,TT75239,review,ambiguous,3398259,85.71428571428572,0.0,,not_in_master,False,review,False,,False
-INC0415,PHILIPS,32BDL5050D,auto_match,ok,4499060,100.0,10.0,4499060.0,lower,True,auto_match,False,INC0415,False
-INC0416,VIEWSONIC,IN8621C2C,auto_match,ok,4481375,100.0,11.111111111111114,4481375.0,duplicate_of_hyphen_to_space,True,auto_match,False,INC0100,True
-INC0417,LG,2BL85U,auto_match,ok,2363762,92.3076923076923,15.384615384615387,2363762.0,typo,True,auto_match,False,INC0417,False
-INC0418,TRAULX,TX86P,auto_match,ok,3554059,100.0,20.0,3554059.0,lower,True,auto_match,False,INC0418,False
-INC0419,NEWLINE,TT6523QAS,auto_match,ok,2545403,100.0,11.111111111111114,2545403.0,hyphen_to_space,True,auto_match,False,INC0419,False
-INC0420,PHILIPS,32BDL4050Q,auto_match,ok,3998763,100.0,10.0,3998763.0,hyphen_to_space,True,auto_match,False,INC0420,False
-INC0421,MAXHUB,B8650A,auto_match,ok,4690734,100.0,100.0,4690734.0,brand_variant,True,auto_match,False,INC0421,False
-INC0422,SMART,IDT651,auto_match,ok,4515618,100.0,16.666666666666657,4515618.0,hyphen_to_space,True,auto_match,False,INC0422,False
-INC0423,DABLIU,E1ML159Y,auto_match,ok,4514131,100.0,12.5,4514131.0,hyphen_to_space,True,auto_match,False,INC0423,False
-INC0424,SICOMPUTER,SCENANT86,auto_match,ok,2396901,100.0,11.111111111111114,2396901.0,brand_variant,True,auto_match,False,INC0424,False
-INC0425,MSI,PROMP272PMGDE,auto_match,ok,3624430,100.0,7.692307692307693,3624430.0,hyphen_to_space,True,auto_match,False,INC0425,False
-INC0426,YEALINK,MEETINGDISPLAY84,review,ambiguous,4470520,93.75,0.4166666666666714,,not_in_master,False,review,False,,False
-INC0427,PROWISE,PW1170980005,auto_match,ok,4723854,100.0,8.333333333333343,4723854.0,typo,True,auto_match,False,INC0427,False
-INC0428,LG,32BN88U7,review,tail_variant,2362706,93.33333333333333,5.833333333333329,,not_in_master,False,auto_match,True,,False
-INC0429,ELO,ET404L,auto_match,ok,3360618,92.3076923076923,15.384615384615387,3360618.0,typo,True,auto_match,False,INC0429,False
-INC0430,PROMETHEAN,AP9B65,auto_match,ok,4586382,100.0,23.07692307692308,4586382.0,hyphen_to_space,True,auto_match,False,INC0430,False
-INC0431,PHILIPS,172B9T,auto_match,ok,2351996,100.0,16.666666666666657,2351996.0,clean,True,auto_match,False,INC0002,True
-INC0432,LG,75UH7Q,auto_match,ok,4520427,100.0,16.666666666666657,4520427.0,duplicate_of_brand_variant,True,auto_match,False,INC0137,True
-INC0433,SAMSUNG,LH43QHCEBGCXZA,auto_match,ok,2507627,100.0,7.142857142857139,2507627.0,retailer_words,True,auto_match,False,INC0433,False
-INC0434,ASUS,VU27UCLZ,auto_match,ok,4726574,100.0,100.0,4726574.0,clean,True,auto_match,False,INC0079,True
-INC0435,SAMSUNG,QM65R,auto_match,ok,2349067,100.0,20.0,2349067.0,brand_variant,True,auto_match,False,INC0435,False
-INC0436,SHARP,PNME862,auto_match,ok,3722650,100.0,7.692307692307693,3722650.0,retailer_words,True,auto_match,False,INC0436,False
-INC0437,CLEVERTOUCH,CLEVERTOUCHIMPACTPLUS86,review,ambiguous,2349868,100.0,4.347826086956516,2349868.0,hyphen_to_space,True,review,False,,False
-INC0438,SAMSUNG,LH13QBRMBGCXZA,auto_match,ok,2453011,100.0,7.142857142857139,2453011.0,retailer_words,True,auto_match,False,INC0438,False
-INC0439,CLEVERTOUCH,IMPACTLUX265,review,ambiguous,4481089,100.0,4.347826086956516,4481089.0,duplicate_of_hyphen_to_space,True,review,False,,False
-INC0440,BENQ,SH5504C,auto_match,ok,3814665,100.0,7.692307692307693,3814665.0,retailer_words,True,auto_match,False,INC0440,False
-INC0441,VIEWSONIC,IFP86G1,auto_match,ok,2732803,100.0,6.666666666666671,2732803.0,clean,True,auto_match,False,INC0441,False
-INC0442,CHANGJIA,TE75YYTE75CJTE75SE75T75TP75SC75GL75VW75DS65SMA9L75VOVA753QTP75TM75SMA875SMA8L75SMA975SMA11L75SMA1175SMA75CANBE09STANDSFORNUMBERAZAZ,auto_match,ok,3892309,100.0,19.841269841269835,3892309.0,brand_variant,True,auto_match,False,INC0442,False
-INC0443,IBOARD/STARBOARD,TEQS75,auto_match,ok,3619571,100.0,14.285714285714278,3619571.0,hyphen_to_space,True,auto_match,False,INC0443,False
-INC0444,IBOARD/STARBOARD,TEQS76,review,size_conflict,3619572,83.33333333333334,0.0,,not_in_master,False,review,False,,False
-INC0445,CLEVERTOUCH,PROSERIES375,auto_match,ok,4439352,100.0,8.333333333333343,4439352.0,typo,True,auto_match,False,INC0445,False
-INC0446,LG,75TR3PNB,auto_match,ok,3361006,100.0,12.5,3361006.0,retailer_words,True,auto_match,False,INC0446,False
-INC0447,EIZO,FLEXSCANEV3851X,auto_match,ok,4528800,100.0,6.666666666666671,4528800.0,brand_variant,True,auto_match,False,INC0447,False
-INC0448,MSI,MODERNMD2712PW,auto_match,ok,2636071,100.0,7.142857142857139,2636071.0,hyphen_to_space,True,auto_match,False,INC0448,False
-INC0449,BENQ,RE7505D,auto_match,ok,4623317,100.0,6.666666666666671,4623317.0,hyphen_to_space,True,auto_match,False,INC0449,False
-INC0450,HISENSE,43DP31FB,review,tail_variant,4471255,94.11764705882352,100.0,4471255.0,typo,True,auto_match,True,,False
-INC0451,BENQ,RE7505AH,auto_match,ok,4586214,100.0,12.5,4586214.0,duplicate_of_clean,True,auto_match,False,INC0275,True
-INC0452,NEWLINE,TT8626QELT,auto_match,ok,4586791,100.0,10.0,4586791.0,lower,True,auto_match,False,INC0452,False
-INC0453,IBOARD,TEYL6X86,auto_match,ok,4613154,100.0,12.5,4613154.0,hyphen_to_space,True,auto_match,False,INC0453,False
-INC0454,MAXHUB,ND75CMB,auto_match,ok,4514474,100.0,14.285714285714278,4514474.0,brand_variant,True,auto_match,False,INC0454,False
-INC0455,DELL,P2426E,auto_match,ok,4572943,100.0,7.692307692307693,4572943.0,lower,True,auto_match,False,INC0455,False
-INC0456,SYNETECH,SYNETECHT6535V,review,ambiguous,3999649,100.0,3.7037037037036953,3999649.0,retailer_words,True,review,False,,False
-INC0457,SHARP,PNM982,auto_match,ok,4480568,100.0,7.692307692307693,4480568.0,clean,True,auto_match,False,INC0006,True
-INC0458,BENQ,RE86047,review,tail_variant,3477642,92.3076923076923,6.593406593406584,,not_in_master,False,auto_match,True,,False
-INC0459,LG,27BR550Y,auto_match,ok,2402072,100.0,12.5,2402072.0,retailer_words,True,auto_match,False,INC0459,False
-INC0460,DELL,P2725DEF,auto_match,ok,3999505,100.0,6.666666666666671,3999505.0,hyphen_to_space,True,auto_match,False,INC0460,False
-INC0461,ASUS,MB16NCG6,review,tail_variant,4498535,93.33333333333333,100.0,,not_in_master,False,auto_match,True,,False
-INC0462,BENQ,ST5504B,auto_match,ok,3999327,100.0,14.285714285714278,3999327.0,clean,True,auto_match,False,INC0462,False
-INC0463,TCL,PID75P6M,review,ambiguous,4497540,94.11764705882352,0.0,4497544.0,typo,False,review,False,,False
-INC0464,ASUS,VA249QGSG,auto_match,ok,3722074,100.0,5.263157894736835,3722074.0,clean,True,auto_match,False,INC0464,False
-INC0465,CLEVERTOUCH,75LITEBYCLEVERTOUCH,auto_match,ok,4726134,100.0,5.263157894736835,4726134.0,typo,True,auto_match,False,INC0465,False
-INC0466,BENQ,NE75001B,auto_match,ok,4517400,100.0,6.666666666666671,4517400.0,brand_variant,True,auto_match,False,INC0466,False
-INC0467,LG,24BL650C,auto_match,ok,2349888,100.0,12.5,2349888.0,lower,True,auto_match,False,INC0467,False
-INC0468,LENOVO,A26270FT0,auto_match,ok,4639154,100.0,11.111111111111114,4639154.0,clean,True,auto_match,False,INC0468,False
-INC0469,BENQ,RE9805AC,auto_match,ok,4731474,100.0,5.882352941176478,4731474.0,brand_variant,True,auto_match,False,INC0469,False
-INC0470,PHILIPS,75BDL5050D,auto_match,ok,4499063,100.0,10.0,4499063.0,retailer_words,True,auto_match,False,INC0470,False
-INC0471,DELL,E2426HS,auto_match,ok,4576720,100.0,6.666666666666671,4576720.0,brand_variant,True,auto_match,False,INC0471,False
-INC0472,BENQ,RE7505E,auto_match,ok,4572809,100.0,6.666666666666671,4572809.0,hyphen_to_space,True,auto_match,False,INC0095,True
-INC0473,HP,HP549PM,auto_match,ok,4480907,100.0,14.285714285714278,4480907.0,hyphen_to_space,True,auto_match,False,INC0473,False
-INC0474,PROWISE,PW1170750004,auto_match,ok,4586216,100.0,8.333333333333343,4586216.0,typo,True,auto_match,False,INC0474,False
-INC0475,HISENSE,65VCB9A8,review,low_score,2515556,87.5,12.5,,not_in_master,False,review,False,,False
-INC0476,AHA,HYBRIDQ7013B,auto_match,ok,4515853,100.0,8.333333333333343,4515853.0,clean,True,auto_match,False,INC0063,True
-INC0477,PROWISE,PW1190650001,auto_match,ok,4517829,100.0,8.333333333333343,4517829.0,brand_variant,True,auto_match,False,INC0333,True
-INC0478,LG,50UL5QM,auto_match,ok,4497644,100.0,14.285714285714278,4497644.0,clean,True,auto_match,False,INC0478,False
-INC0479,MAXHUB,U6540,auto_match,ok,4498399,100.0,20.0,4498399.0,lower,True,auto_match,False,INC0479,False
-INC0480,I3TOUCH,I3TOUCHEONE75I,auto_match,ok,3417553,100.0,7.142857142857139,3417553.0,brand_variant,True,auto_match,False,INC0480,False
+record_id,brand,query,tier,reason,pred_master_id,score,gap,true_master_id,corruption,correct,tier_v1,tail_edit,canonical_id,is_duplicate,brand_raw,model_raw,size_raw
+INC0001,LG,50UL3QE,auto_match,ok,4437607,100.0,14.285714285714278,4437607.0,hyphen_to_space,True,auto_match,False,INC0001,False,Lg,50UL3Q E,
+INC0002,SONY,FW65BZ35P,auto_match,ok,4510459,100.0,11.111111111111114,4510459.0,duplicate_of_hyphen_to_space,True,auto_match,False,INC0002,False,Sony,FW 65BZ35P,65.0
+INC0003,ACER,V277PB,auto_match,ok,3619580,100.0,9.090909090909093,3619580.0,duplicate_of_hyphen_to_space,True,auto_match,False,INC0003,False,Acer,V277 PB,27.0
+INC0004,LG,24BA750,auto_match,ok,3531162,100.0,14.285714285714278,3531162.0,clean,True,auto_match,False,INC0004,False,Lg,24BA750,
+INC0005,LG,27BA650,auto_match,ok,3531160,100.0,14.285714285714278,3531160.0,clean,True,auto_match,False,INC0005,False,Lg,27BA650,27.0
+INC0006,WEONEX,WXWB08622H,auto_match,ok,3892614,100.0,10.0,3892614.0,duplicate_of_hyphen_to_space,True,auto_match,False,INC0006,False,Weonex,WX WB08622H,85.6
+INC0007,VIEWSONIC,V20437,auto_match,ok,4015679,92.3076923076923,15.384615384615387,4015679.0,typo,True,auto_match,False,INC0007,False,Viewsonic,V20437,
+INC0008,I3,A4NT75,auto_match,ok,4510437,100.0,16.666666666666657,4510437.0,retailer_words,True,auto_match,False,INC0008,False,I3,A4-NT-75 75in Commercial Display,74.5
+INC0009,CLEAR TOUCH,7086X1,review,low_score,2406090,83.33333333333334,100.0,,not_in_master,False,review,False,,False,Clear Touch,7086X1,85.6
+INC0010,VIEWSONIC,VS20435,auto_match,ok,4000245,100.0,14.285714285714278,4000245.0,hyphen_to_space,True,auto_match,False,INC0010,False,Viewsonic,VS20435,97.5
+INC0011,HORION,65M8A,auto_match,ok,4726114,100.0,20.0,4726114.0,hyphen_to_space,True,auto_match,False,INC0011,False,Horion,65M8A,64.5
+INC0012,PHILIPS,242B1TC,auto_match,ok,2371588,100.0,14.285714285714278,2371588.0,duplicate_of_brand_variant,True,auto_match,False,INC0012,False,PHILIPS Inc.,242B1TC,23.8
+INC0013,VIVITEK,EK757I5,review,tail_variant,4005746,92.3076923076923,15.384615384615387,,not_in_master,False,auto_match,True,,False,Vivitek,EK757I5,74.5
+INC0014,BENQ,RE9804FV,auto_match,ok,3701877,100.0,5.882352941176478,3701877.0,clean,True,auto_match,False,INC0014,False,Benq,RE9804FV,
+INC0015,OPTOMA,SLSRK,review,ambiguous,3815169,90.9090909090909,0.0,3815169.0,typo,True,review,False,,False,Optoma,SLSRK,64.5
+INC0016,NEWLINE,TT753QA,auto_match,ok,4498470,93.33333333333333,5.833333333333329,4498470.0,typo,True,auto_match,False,INC0016,False,Newline,TT-753QA,74.5
+INC0017,VIEWSONIC,VX1754,auto_match,ok,3557085,100.0,16.666666666666657,3557085.0,duplicate_of_hyphen_to_space,True,auto_match,False,INC0017,False,Viewsonic,VX1754,17.3
+INC0018,PHILIPS,75BDL4511D,auto_match,ok,2390629,100.0,10.0,2390629.0,lower,True,auto_match,False,INC0018,False,Philips,75bdl4511d,
+INC0019,VIEWSONIC,IFP86341C,auto_match,ok,4015680,100.0,11.111111111111114,4015680.0,hyphen_to_space,True,auto_match,False,INC0019,False,Viewsonic,IFP8634 1C,
+INC0020,BENQ,RE7504AB,auto_match,ok,3845277,100.0,6.666666666666671,3845277.0,duplicate_of_retailer_words,True,auto_match,False,INC0020,False,Benq,RE7504AB 75in Commercial Display,75.0
+INC0021,NEWLINE,XRT65XXXXXXX,auto_match,ok,4593714,100.0,8.333333333333343,4593714.0,hyphen_to_space,True,auto_match,False,INC0021,False,Newline,XRT 65XXXXXXX,64.5
+INC0022,PHILIPS,55BDL4150D,auto_match,ok,2341021,100.0,10.0,2341021.0,retailer_words,True,auto_match,False,INC0022,False,Philips,55BDL4150D 55in Commercial Display,54.6
+INC0023,PHILIPS,65BDL4650D,auto_match,ok,2494933,100.0,10.0,2494933.0,hyphen_to_space,True,auto_match,False,INC0023,False,Philips,65BDL4650D,
+INC0024,PHILIPS,279P1B,auto_match,ok,2397593,100.0,9.090909090909093,2397593.0,duplicate_of_brand_variant,True,auto_match,False,INC0024,False,PHILIPS Inc.,279P1B,27.0
+INC0025,BENQ,NE75001A,auto_match,ok,4517399,100.0,6.666666666666671,4517399.0,brand_variant,True,auto_match,False,INC0025,False,BENQ Inc.,NE75001A,75.0
+INC0026,"IBOARD, STARBOARD",TECT32MAX,auto_match,ok,4481365,100.0,100.0,4481365.0,retailer_words,True,auto_match,False,INC0026,False,"Iboard, Starboard",TE-CT-32MAX 32in Commercial Display,
+INC0027,DELL,P2425DEC,auto_match,ok,3627020,100.0,6.666666666666671,3627020.0,brand_variant,True,auto_match,False,INC0027,False,DELL Inc.,P2425DEC,
+INC0028,LG,49UM5N,auto_match,ok,2494947,100.0,16.666666666666657,2494947.0,retailer_words,True,auto_match,False,INC0028,False,Lg,49UM5N-# 49in Commercial Display,48.5
+INC0029,ACER,CB272U9,review,ambiguous,2357759,92.3076923076923,0.0,,not_in_master,False,review,False,,False,Acer,CB272U_9,27.0
+INC0030,LG,75UH7N,auto_match,ok,3813000,100.0,16.666666666666657,3813000.0,clean,True,auto_match,False,INC0030,False,Lg,75UH7N-#,74.5
+INC0031,VIEWSONIC,VA2714MH,auto_match,ok,3619574,100.0,12.5,3619574.0,brand_variant,True,auto_match,False,INC0031,False,VIEWSONIC Inc.,VA2714-MH,27.0
+INC0032,PHILIPS,75BDL41522,review,low_score,3417504,90.0,10.0,,not_in_master,False,review,False,,False,Philips,75BDL41522,74.5
+INC0033,LG,32B88UK,auto_match,ok,3626843,93.33333333333333,7.619047619047606,3626843.0,typo,True,auto_match,False,INC0033,False,Lg,32B88UK,31.5
+INC0034,PHILIPS,86BDL4150Q,auto_match,ok,4698174,100.0,10.0,4698174.0,brand_variant,True,auto_match,False,INC0034,False,PHILIPS Inc.,86BDL4150Q,85.6
+INC0035,PHILIPS,272S9JAL,auto_match,ok,2399124,100.0,12.5,2399124.0,retailer_words,True,auto_match,False,INC0035,False,Philips,272S9JAL 27in Commercial Display,27.0
+INC0036,BENQ,RE505E,review,ambiguous,4572809,92.3076923076923,0.0,4572809.0,duplicate_of_typo,True,review,False,,False,Benq,RE505E,75.0
+INC0037,LENOVO,A25160WX0,auto_match,ok,4586367,100.0,100.0,4586367.0,brand_variant,True,auto_match,False,INC0037,False,LENOVO Inc.,A25160WX0,16.0
+INC0038,BENQ,NE75001D,auto_match,ok,4517402,100.0,6.666666666666671,4517402.0,clean,True,auto_match,False,INC0038,False,Benq,NE75001D,
+INC0039,PHILIPS,172B9TN,auto_match,ok,2351996,100.0,14.285714285714278,2351996.0,duplicate_of_clean,True,auto_match,False,INC0039,False,Philips,172B9TN,17.0
+INC0040,SWEDX,UMX55K801,auto_match,ok,2683983,100.0,100.0,2683983.0,brand_variant,True,auto_match,False,INC0040,False,SWEDX Inc.,UMX-55K8-01,54.6
+INC0041,SYNETECH,CESY2265982O,auto_match,ok,2401858,100.0,8.333333333333343,2401858.0,hyphen_to_space,True,auto_match,False,INC0041,False,Synetech,CESY2265982O,64.5
+INC0042,BENQ,CP5505,auto_match,ok,4529030,100.0,100.0,4529030.0,lower,True,auto_match,False,INC0042,False,Benq,cp5505,54.6
+INC0043,ADESA,AD6552W,auto_match,ok,3423287,100.0,14.285714285714278,3423287.0,duplicate_of_retailer_words,True,auto_match,False,INC0043,False,Adesa,AD6552W 65in Commercial Display,64.5
+INC0044,AHA,HYBRIDQ70126,review,low_score,4515853,91.66666666666666,8.333333333333314,,not_in_master,False,review,False,,False,Aha,HYBRID-Q70126,74.5
+INC0045,BENQ,SL6504T,auto_match,ok,3798842,100.0,7.692307692307693,3798842.0,lower,True,auto_match,False,INC0045,False,Benq,sl6504t,65.0
+INC0046,BENQ,RM505E,review,ambiguous,4514597,92.3076923076923,0.0,4514597.0,typo,True,review,False,,False,Benq,RM505E,
+INC0047,SAMSUNG,LH65QMREBGCXZ2,review,tail_variant,2349067,92.85714285714286,7.142857142857139,,not_in_master,False,auto_match,True,,False,Samsung,LH65QMREBGCXZ2,64.5
+INC0048,LG,27UP0B,auto_match,ok,2390586,92.3076923076923,15.384615384615387,2390586.0,typo,True,auto_match,False,INC0048,False,Lg,27UP0B-*,27.0
+INC0049,TADI,TADITOUCH298,auto_match,ok,4015923,100.0,8.333333333333343,4015923.0,hyphen_to_space,True,auto_match,False,INC0049,False,Tadi,TADI TOUCH 2 98,98.0
+INC0050,PLANAR,SLP65T,auto_match,ok,3722178,100.0,16.666666666666657,3722178.0,brand_variant,True,auto_match,False,INC0050,False,PLANAR Inc.,SLP65-T,
+INC0051,BENQ,RE8604B,auto_match,ok,3477643,100.0,6.666666666666671,3477643.0,lower,True,auto_match,False,INC0051,False,Benq,re8604b,86.0
+INC0052,SHARP,MULTISYNCEA242W,review,ambiguous,4020891,100.0,3.225806451612897,4020891.0,lower,True,review,False,,False,Sharp,multisync ea242w,24.1
+INC0053,NEWLINE,XRT55XXXXXXX,auto_match,ok,4593694,100.0,8.333333333333343,4593694.0,lower,True,auto_match,False,INC0053,False,Newline,xrt-55xxxxxxx,54.6
+INC0054,LANIX,LX240,auto_match,ok,4005656,100.0,100.0,4005656.0,lower,True,auto_match,False,INC0054,False,Lanix,lx240,23.8
+INC0055,BENQ,GL280,review,ambiguous,2349023,90.9090909090909,0.0,2352652.0,typo,False,review,False,,False,Benq,GL280,
+INC0056,ASUS,PA278QV9,review,tail_variant,2354478,93.33333333333333,5.833333333333329,,not_in_master,False,auto_match,True,,False,Asus,PA278QV-9,27.0
+INC0057,DELL,P2425DE7,review,tail_variant,3627020,93.33333333333333,7.619047619047606,,not_in_master,False,auto_match,True,,False,Dell,P2425DE7,23.8
+INC0058,CLEVERTOUCH,CLEVERTOUCH75UXPRO2,auto_match,ok,2378340,100.0,13.513513513513516,2378340.0,lower,True,auto_match,False,INC0058,False,Clevertouch,"clevertouch 75"" ux pro 2",
+INC0059,HORION,86M6APROV2,auto_match,ok,4529313,100.0,10.0,4529313.0,clean,True,auto_match,False,INC0059,False,Horion,86M6APROV2,86.0
+INC0060,I3TOUCH,I3TOUCHVONE7509AZAZHYPHENORBLANK,auto_match,ok,3798856,100.0,6.25,3798856.0,typo,True,auto_match,False,INC0060,False,I3Touch,"I3TOUCH V-ONE 75*******(*=0-9, A-Z, A-Z, +, - (HYPHEN), /, \ OR BLANK)",75.0
+INC0061,BENQ,RE6505C,auto_match,ok,4623296,100.0,6.666666666666671,4623296.0,clean,True,auto_match,False,INC0061,False,Benq,RE6505C,65.0
+INC0062,BENQ,GW2485TC,auto_match,ok,2382263,100.0,12.5,2382263.0,retailer_words,True,auto_match,False,INC0062,False,Benq,GW2485TC 24in Commercial Display,23.8
+INC0063,PHILIPS,98BDL5050D,auto_match,ok,4499092,100.0,10.0,4499092.0,duplicate_of_clean,True,auto_match,False,INC0063,False,Philips,98BDL5050D,97.5
+INC0064,TCL,PID65P45X,auto_match,ok,4497503,100.0,5.882352941176478,4497503.0,retailer_words,True,auto_match,False,INC0064,False,Tcl,PID65P45X 65in Commercial Display,
+INC0065,ASUS,PA27UCDMRR,auto_match,ok,4517796,100.0,10.0,4517796.0,clean,True,auto_match,False,INC0065,False,Asus,PA27UCDMR-R,26.5
+INC0066,PHILIPS,55BDL3510Q,auto_match,ok,2361438,100.0,10.0,2361438.0,hyphen_to_space,True,auto_match,False,INC0066,False,Philips,55BDL3510Q,
+INC0067,HUAWEI,IHB265S,auto_match,ok,4498532,100.0,14.285714285714278,4498532.0,retailer_words,True,auto_match,False,INC0067,False,Huawei,IHB2-65S* 65in Commercial Display,64.5
+INC0068,SAMSUNG,LH55QMCEBGCXG0,review,tail_variant,2507631,92.85714285714286,7.142857142857139,,not_in_master,False,auto_match,True,,False,Samsung,LH55QMCEBGCXG0,54.6
+INC0069,SAMSUNG,LH85QBCEBGCXZA,auto_match,ok,2631810,100.0,7.142857142857139,2631810.0,lower,True,auto_match,False,INC0069,False,Samsung,lh85qbcebgcxza,84.6
+INC0070,PLANAR,BLANK,auto_match,ok,4520418,100.0,16.666666666666657,4520418.0,duplicate_of_brand_variant,True,auto_match,False,INC0070,False,PLANAR Inc.,BLANK,37.5
+INC0071,NEWLINE,DSX756,review,tail_variant,4520698,92.3076923076923,15.384615384615387,4520698.0,typo,True,auto_match,True,,False,Newline,DSX-756,
+INC0072,HISENSE,65MR6EE,auto_match,ok,2515556,93.33333333333333,5.833333333333329,2515556.0,typo,True,auto_match,False,INC0072,False,Hisense,65MR6E-E,64.5
+INC0073,ELO,ET1502L,auto_match,ok,2396857,100.0,14.285714285714278,2396857.0,clean,True,auto_match,False,INC0073,False,Elo,ET1502L,15.6
+INC0074,VIVITEK,EK756I,auto_match,ok,3624415,100.0,16.666666666666657,3624415.0,hyphen_to_space,True,auto_match,False,INC0074,False,Vivitek,EK756I,
+INC0075,CLEVERTOUCH,86LITEBYCLEVERTOUCH,auto_match,ok,4726154,100.0,5.263157894736835,4726154.0,brand_variant,True,auto_match,False,INC0075,False,CLEVERTOUCH Inc.,"86"" LITE BY CLEVERTOUCH",85.6
+INC0076,BENQ,RE7504FV4,review,tail_variant,3477621,94.11764705882352,5.228758169934636,,not_in_master,False,auto_match,True,,False,Benq,RE7504FV4,75.0
+INC0077,LG,55VL5J,review,tail_variant,2387697,92.3076923076923,8.974358974358964,2387697.0,typo,True,auto_match,True,,False,Lg,55VL5J-#,54.6
+INC0078,MAXHUB,UW105ND,auto_match,ok,2740378,100.0,100.0,2740378.0,duplicate_of_clean,True,auto_match,False,INC0078,False,Maxhub,UW105ND,104.7
+INC0079,NEWLINE,STV115XXXXXXXXXX,review,ambiguous,4724634,100.0,3.225806451612897,4724634.0,duplicate_of_hyphen_to_space,True,review,False,,False,Newline,STV 115XXXXXXXXXX,114.5
+INC0080,ACER,MK221QC,auto_match,ok,4005741,100.0,23.07692307692308,4005741.0,duplicate_of_retailer_words,True,auto_match,False,INC0080,False,Acer,MK221Q_C 22in Commercial Display,21.5
+INC0081,ASUS,PA27USDY,auto_match,ok,4572934,100.0,12.5,4572934.0,brand_variant,True,auto_match,False,INC0081,False,ASUS Inc.,PA27USDY,26.7
+INC0082,EMOTIONS,EMHP65AA27BDZ3575,review,tail_variant,4572871,94.11764705882352,100.0,,not_in_master,False,auto_match,True,,False,Emotions,EM-HP65AA27BDZ3575,64.5
+INC0083,PHILIPS,24B2N2100A,auto_match,ok,4619154,100.0,5.263157894736835,4619154.0,retailer_words,True,auto_match,False,INC0083,False,Philips,24B2N2100A 24in Commercial Display,
+INC0084,ADESA,AD6533,auto_match,ok,2608758,100.0,16.666666666666657,2608758.0,brand_variant,True,auto_match,False,INC0084,False,ADESA Inc.,AD6533,64.5
+INC0085,PHILIPS,65BDL6005X,auto_match,ok,2401883,100.0,20.0,2401883.0,retailer_words,True,auto_match,False,INC0085,False,Philips,65BDL6005X 65in Commercial Display,65.0
+INC0086,ADESA,AD6552W,auto_match,ok,3423287,100.0,14.285714285714278,3423287.0,retailer_words,True,auto_match,False,INC0043,True,Adesa,AD6552W 65in Commercial Display,64.5
+INC0087,HISENSE,75VH6E,auto_match,ok,2515540,100.0,16.666666666666657,2515540.0,lower,True,auto_match,False,INC0087,False,Hisense,75vh6e,74.5
+INC0088,VIEWSONIC,I6503,review,low_score,4000283,90.9090909090909,100.0,4000283.0,typo,True,review,False,,False,Viewsonic,I6503,
+INC0089,HP,HPE24G5,auto_match,ok,2399345,100.0,14.285714285714278,2399345.0,brand_variant,True,auto_match,False,INC0089,False,HP Inc.,HP E24 G5,23.8
+INC0090,PHILIPS,75BDL20508,review,low_score,4729174,90.0,10.0,,not_in_master,False,review,False,,False,Philips,75BDL20508,74.5
+INC0091,PHILIPS,223SE,review,low_score,2353653,90.9090909090909,7.575757575757564,2353653.0,typo,True,review,False,,False,Philips,223SE,21.5
+INC0092,BENQ,RE8604FVE,auto_match,ok,3477656,100.0,5.882352941176478,3477656.0,hyphen_to_space,True,auto_match,False,INC0092,False,Benq,RE8604FVE,86.0
+INC0093,AE TOUCH TECHNOLOGIES,AES63,review,low_score,2400222,80.0,100.0,,not_in_master,False,review,False,,False,Ae Touch Technologies,AES-63,64.5
+INC0094,BENQ,RE7504AB,auto_match,ok,3845277,100.0,6.666666666666671,3845277.0,retailer_words,True,auto_match,False,INC0020,True,Benq,RE7504AB 75in Commercial Display,
+INC0095,SAMSUNG,QB55B,auto_match,ok,2390704,100.0,9.090909090909093,2390704.0,duplicate_of_clean,True,auto_match,False,INC0095,False,Samsung,QB55B,54.6
+INC0096,DABLIU,E1ML156Y,auto_match,ok,4514132,100.0,12.5,4514132.0,brand_variant,True,auto_match,False,INC0096,False,DABLIU Inc.,E1M-L156Y,64.5
+INC0097,MAXHUB,V5580,auto_match,ok,4725674,100.0,20.0,4725674.0,brand_variant,True,auto_match,False,INC0097,False,MAXHUB Inc.,V5580,
+INC0098,VIEWSONIC,IFP8651,auto_match,ok,4000244,100.0,14.285714285714278,4000244.0,lower,True,auto_match,False,INC0098,False,Viewsonic,ifp8651,85.6
+INC0099,HISENSE,86GM5,auto_match,ok,2765436,100.0,20.0,2765436.0,duplicate_of_hyphen_to_space,True,auto_match,False,INC0099,False,Hisense,86GM5++,85.6
+INC0100,VIEWSONIC,IN8621C2C,auto_match,ok,4481375,100.0,11.111111111111114,4481375.0,lower,True,auto_match,False,INC0100,False,Viewsonic,in8621c-2c,85.6
+INC0101,ASUS,XG259CMS,auto_match,ok,3361104,100.0,25.0,3361104.0,brand_variant,True,auto_match,False,INC0101,False,ASUS Inc.,XG259CMS,24.5
+INC0102,MAXHUB,ND86CMB,auto_match,ok,4514476,100.0,14.285714285714278,4514476.0,retailer_words,True,auto_match,False,INC0102,False,Maxhub,ND86CMB 86in Commercial Display,
+INC0103,MSI,PROMP273QPE2,auto_match,ok,3436227,100.0,9.090909090909093,3436227.0,brand_variant,True,auto_match,False,INC0103,False,MSI Inc.,PRO MP273QP E2,26.9
+INC0104,BENQ,RE6504FVD,auto_match,ok,3477639,100.0,5.882352941176478,3477639.0,retailer_words,True,auto_match,False,INC0104,False,Benq,RE6504FVD 65in Commercial Display,65.0
+INC0105,SHARP,PNM862,auto_match,ok,4480567,100.0,7.692307692307693,4480567.0,brand_variant,True,auto_match,False,INC0105,False,SHARP Inc.,PN-M862,
+INC0106,VIVITEK,EK757IM,auto_match,ok,4005746,100.0,14.285714285714278,4005746.0,lower,True,auto_match,False,INC0106,False,Vivitek,ek757im,74.5
+INC0107,IMAGO,IMB86AIOSST,auto_match,ok,3418999,100.0,9.090909090909093,3418999.0,typo,True,auto_match,False,INC0107,False,Imago,IMB-86AIOS-ST,
+INC0108,DABLIU,DBLWEE8MB75N40T4K,auto_match,ok,2398506,100.0,5.882352941176478,2398506.0,brand_variant,True,auto_match,False,INC0108,False,DABLIU Inc.,DBLWE-E8M-B75N-40T-4K,
+INC0109,PHILIPS,55BDL3207X,auto_match,ok,2395718,100.0,10.0,2395718.0,brand_variant,True,auto_match,False,INC0109,False,PHILIPS Inc.,55BDL3207X,54.6
+INC0110,TCL,TE32O,auto_match,ok,4520185,100.0,20.0,4520185.0,brand_variant,True,auto_match,False,INC0110,False,TCL Inc.,TE32O,
+INC0111,SAMSUNG,QM43BT,auto_match,ok,2396028,100.0,16.666666666666657,2396028.0,clean,True,auto_match,False,INC0111,False,Samsung,QM43B-T,
+INC0112,PHILIPS,50BDL4150Q,auto_match,ok,4696674,100.0,10.0,4696674.0,retailer_words,True,auto_match,False,INC0112,False,Philips,50BDL4150Q 50in Commercial Display,
+INC0113,VIVITEK,B652IM,auto_match,ok,3361120,92.3076923076923,15.384615384615387,3361120.0,typo,True,auto_match,False,INC0113,False,Vivitek,B652IM,64.5
+INC0114,NEWLINE,TT8624S,auto_match,ok,3705396,100.0,14.285714285714278,3705396.0,clean,True,auto_match,False,INC0114,False,Newline,TT-8624S,85.6
+INC0115,CLEVERTOUCH,CLEVERTOUHX565,auto_match,ok,3706640,96.55172413793103,6.896551724137922,3706640.0,typo,True,auto_match,False,INC0115,False,Clevertouch,"CLEVERTOUH X5 65""",64.5
+INC0116,AHA,ULTRA864RU86INCHDISPLAY,auto_match,ok,4515612,97.87234042553192,8.510638297872347,4515612.0,typo,True,auto_match,False,INC0116,False,Aha,ULTRA-864RU 86-INCH DISPLAY,
+INC0117,BENQ,SH5504T,auto_match,ok,3814668,100.0,7.692307692307693,3814668.0,lower,True,auto_match,False,INC0117,False,Benq,sh5504t,55.0
+INC0118,NEWLINE,TT8626QULT,auto_match,ok,4593734,100.0,10.0,4593734.0,clean,True,auto_match,False,INC0118,False,Newline,TT-8626QULT,85.6
+INC0119,ACER,V47YBI,auto_match,ok,2371587,92.3076923076923,8.974358974358964,2371587.0,typo,True,auto_match,False,INC0119,False,Acer,V47Y BI,23.8
+INC0120,HISENSE,100DM66GE,auto_match,ok,4586639,100.0,5.882352941176478,4586639.0,clean,True,auto_match,False,INC0120,False,Hisense,100DM66GE,99.5
+INC0121,LG,55UM5N,auto_match,ok,2494908,100.0,16.666666666666657,2494908.0,clean,True,auto_match,False,INC0121,False,Lg,55UM5N-#,54.6
+INC0122,SAMSUNG,QB65C,auto_match,ok,2631781,100.0,9.090909090909093,2631781.0,lower,True,auto_match,False,INC0122,False,Samsung,qb65c,
+INC0123,TCL,PID32P60R,auto_match,ok,4520191,100.0,11.111111111111114,4520191.0,duplicate_of_clean,True,auto_match,False,INC0123,False,Tcl,PID32P60R,31.5
+INC0124,LG,43UL3QE,auto_match,ok,4437606,100.0,14.285714285714278,4437606.0,brand_variant,True,auto_match,False,INC0124,False,LG Inc.,43UL3Q-E,
+INC0125,CLEVERTOUCH,75LITEBYCLEVERTOUC5,review,tail_variant,4726134,94.73684210526316,5.26315789473685,,not_in_master,False,auto_match,True,,False,Clevertouch,"75"" LITE BY CLEVERTOUC5",74.5
+INC0126,SAMSUNG,LH55QBCNBGCXZA,auto_match,ok,2633266,100.0,7.142857142857139,2633266.0,clean,True,auto_match,False,INC0126,False,Samsung,LH55QBCNBGCXZA,54.6
+INC0127,PHILIPS,65DL3152E,auto_match,ok,3417892,94.73684210526316,10.5263157894737,3417892.0,duplicate_of_typo,True,auto_match,False,INC0304,True,Philips,65DL3152E,64.5
+INC0128,BOXLIGHT,MIMIODISPLAYPRO754,auto_match,ok,2378341,100.0,5.555555555555557,2378341.0,retailer_words,True,auto_match,False,INC0128,False,Boxlight,MIMIODISPLAY PRO 754 75in Commercial Display,74.5
+INC0129,PRESTIGIO SOLUTIONS,PSMB011P651,auto_match,ok,4528909,100.0,9.090909090909093,4528909.0,hyphen_to_space,True,auto_match,False,INC0129,False,Prestigio Solutions,PSMB011P651,64.5
+INC0130,MAXHUB,U8650,auto_match,ok,4498402,100.0,20.0,4498402.0,clean,True,auto_match,False,INC0130,False,Maxhub,U8650,85.6
+INC0131,HELGI,HX720,review,low_score,4724694,90.9090909090909,100.0,4724694.0,typo,True,review,False,,False,Helgi,HX720,74.5
+INC0132,TRIUMPH BOARD,TRIUMPHBOARD86IFBLACKPRO,review,ambiguous,4576723,97.95918367346938,4.08163265306122,4576723.0,typo,True,review,False,,False,Triumph Board,"TRIUMPH BOARD 86"" IF BLACK PRO",85.6
+INC0133,CLEVERTOUCH,CLEVERLIVE65CLPROSERIESXTR247COMMERIALDISPLAY,review,ambiguous,3942850,98.9010989010989,2.197802197802204,3942850.0,typo,True,review,False,,False,Clevertouch,"CLEVERLIVE 65"" CL PRO SERIES XTR 24/7 COMMERIAL DISPLAY",64.5
+INC0134,BENQ,NE65001E,auto_match,ok,4517409,100.0,6.666666666666671,4517409.0,clean,True,auto_match,False,INC0134,False,Benq,NE65001E,65.0
+INC0135,DABLIU,E13LC86H8,auto_match,ok,2507837,100.0,11.111111111111114,2507837.0,lower,True,auto_match,False,INC0135,False,Dabliu,e13l-c86h8,86.0
+INC0136,VIEWSONIC,VS17287,auto_match,ok,2349022,100.0,14.285714285714278,2349022.0,retailer_words,True,auto_match,False,INC0136,False,Viewsonic,VS17287 24in Commercial Display,23.5
+INC0137,LG,75UH7Q,auto_match,ok,4520427,100.0,16.666666666666657,4520427.0,lower,True,auto_match,False,INC0137,False,Lg,75uh7q-#,74.5
+INC0138,HISENSE,32DM66G,auto_match,ok,4586381,100.0,14.285714285714278,4586381.0,hyphen_to_space,True,auto_match,False,INC0138,False,Hisense,32DM66G,
+INC0139,CLEVERTOUCH,75IMPACTMAX,auto_match,ok,2397506,100.0,9.090909090909093,2397506.0,lower,True,auto_match,False,INC0139,False,Clevertouch,"75"" impact max",74.5
+INC0140,VIEWSONIC,IFP86G5,review,ambiguous,2732803,85.71428571428572,0.0,,not_in_master,False,review,False,,False,Viewsonic,IFP86G5,85.6
+INC0141,VIEWSONIC,VP27864K,auto_match,ok,2393805,100.0,12.5,2393805.0,brand_variant,True,auto_match,False,INC0141,False,VIEWSONIC Inc.,VP2786-4K,27.0
+INC0142,HAMLET,HM24JFVDR,auto_match,ok,3998551,100.0,11.111111111111114,3998551.0,clean,True,auto_match,False,INC0142,False,Hamlet,HM24JF-VDR,23.8
+INC0143,NEWLINE,STV115XXXXXXXXXX,review,ambiguous,4724634,100.0,3.225806451612897,4724634.0,brand_variant,True,review,False,,False,NEWLINE Inc.,STV-115XXXXXXXXXX,114.5
+INC0144,AOC,G2490VX,auto_match,ok,2365401,100.0,100.0,2365401.0,retailer_words,True,auto_match,False,INC0144,False,Aoc,G2490VX 24in Commercial Display,23.8
+INC0145,LG,24BN55YP,auto_match,ok,2401257,100.0,12.5,2401257.0,lower,True,auto_match,False,INC0145,False,Lg,24bn55yp,23.8
+INC0146,JANCIS,SLM06501,auto_match,ok,3942847,100.0,12.5,3942847.0,hyphen_to_space,True,auto_match,False,INC0146,False,Jancis,SL M06501,64.5
+INC0147,CLEVERTOUCH,IMPACTMAX265,auto_match,ok,3477790,100.0,8.333333333333343,3477790.0,retailer_words,True,auto_match,False,INC0147,False,Clevertouch,IMPACT MAX 2 65'' 65in Commercial Display,
+INC0148,HORION,65M6APRO,auto_match,ok,3722104,100.0,11.111111111111114,3722104.0,hyphen_to_space,True,auto_match,False,INC0148,False,Horion,65M6APRO,65.0
+INC0149,PHILIPS,86BDL3152E,auto_match,ok,3417891,100.0,10.0,3417891.0,duplicate_of_lower,True,auto_match,False,INC0149,False,Philips,86bdl3152e,85.6
+INC0150,HP,HPS5PRO514PNWQXGAMNTR,auto_match,ok,4497658,100.0,100.0,4497658.0,hyphen_to_space,True,auto_match,False,INC0150,False,Hp,HP S5 PRO 514PN WQXGA MNTR,14.0
+INC0151,PHILIPS,42BDL5055P,auto_match,ok,2358018,100.0,100.0,2358018.0,lower,True,auto_match,False,INC0151,False,Philips,42bdl5055p,42.0
+INC0152,HELGI,HX7521,review,low_score,4724694,83.33333333333334,100.0,,not_in_master,False,review,False,,False,Helgi,HX7521,74.5
+INC0153,PROWISE,PW1190650001,auto_match,ok,4517829,100.0,8.333333333333343,4517829.0,duplicate_of_brand_variant,True,auto_match,False,INC0153,False,PROWISE Inc.,PW.1.19065.0001,65.0
+INC0154,VIEWSONIC,IFP75522,auto_match,ok,2613985,100.0,12.5,2613985.0,brand_variant,True,auto_match,False,INC0154,False,VIEWSONIC Inc.,IFP7552-2,75.0
+INC0155,PHILIPS,50BDL4510D,auto_match,ok,2376062,100.0,10.0,2376062.0,hyphen_to_space,True,auto_match,False,INC0155,False,Philips,50BDL4510D,49.5
+INC0156,SAMSUNG,LH13QBCTBGBXZA,auto_match,ok,4480880,100.0,7.142857142857139,4480880.0,lower,True,auto_match,False,INC0156,False,Samsung,lh13qbctbgbxza,
+INC0157,TCL,PID32P60R,auto_match,ok,4520191,100.0,11.111111111111114,4520191.0,hyphen_to_space,True,auto_match,False,INC0123,True,Tcl,PID32P60R,31.5
+INC0158,PLANAR,SLP86,auto_match,ok,3722177,100.0,9.090909090909093,3722177.0,lower,True,auto_match,False,INC0158,False,Planar,slp86,85.6
+INC0159,CLEVERTOUCH,IMPACTLX265,review,ambiguous,4481089,95.65217391304348,4.743083003952577,4481089.0,typo,True,review,False,,False,Clevertouch,"IMPACT LX 2 65""",
+INC0160,IQTOUCH,LE075MDLE75LB75TE75TB75TR75QA75QN75HA75HN75,auto_match,ok,4429447,100.0,100.0,4429447.0,hyphen_to_space,True,auto_match,False,INC0160,False,Iqtouch,"LE075MD, LE####**** 75, LB####**** 75, TE####**** 75,  TB####**** 75,TR####**** 75, QA####**** 75, QN####**** 75, HA####**** 75, HN####**** 75",75.0
+INC0161,YEALINK,MEETINGDISPLAY86,auto_match,ok,4470520,100.0,6.25,4470520.0,brand_variant,True,auto_match,False,INC0161,False,YEALINK Inc.,MEETINGDISPLAY 86,85.7
+INC0162,LENOVO,E2428,auto_match,ok,2396739,100.0,20.0,2396739.0,hyphen_to_space,True,auto_match,False,INC0162,False,Lenovo,E24 28,23.8
+INC0163,HORION,86P6A86CANBEANYALPHANUMERICCHARCTERSYMBOLORBLANK,review,ambiguous,4016305,98.96907216494846,4.123711340206199,4016305.0,typo,True,review,False,,False,Horion,"86P6A;****86*********(* CAN BE ANY ALPHANUMERIC CHARCTER, SYMBOL OR BLANK)",
+INC0164,PLANAR,SLP657,review,low_score,3722178,83.33333333333334,100.0,,not_in_master,False,review,False,,False,Planar,SLP65-7,64.5
+INC0165,LG,27BA750,auto_match,ok,3531161,100.0,14.285714285714278,3531161.0,clean,True,auto_match,False,INC0165,False,Lg,27BA750,27.0
+INC0166,SMART,SBIDGX086NV4,auto_match,ok,4015873,100.0,8.333333333333343,4015873.0,hyphen_to_space,True,auto_match,False,INC0166,False,Smart,SBID GX086N V4,85.6
+INC0167,MAXHUB,UW05ND,auto_match,ok,2740378,92.3076923076923,100.0,2740378.0,typo,True,auto_match,False,INC0078,True,Maxhub,UW05ND,104.7
+INC0168,BENQ,RE9803D,auto_match,ok,2406092,100.0,14.285714285714278,2406092.0,lower,True,auto_match,False,INC0168,False,Benq,re9803d,
+INC0169,BENQ,NE65001B,auto_match,ok,4517406,100.0,6.666666666666671,4517406.0,hyphen_to_space,True,auto_match,False,INC0169,False,Benq,NE65001B,65.0
+INC0170,VIEWSONIC,VS19315,auto_match,ok,2406091,100.0,14.285714285714278,2406091.0,clean,True,auto_match,False,INC0170,False,Viewsonic,VS19315,55.0
+INC0171,PHILIPS,50BDL6017P,auto_match,ok,4005984,100.0,10.0,4005984.0,brand_variant,True,auto_match,False,INC0171,False,PHILIPS Inc.,50BDL6017P,49.5
+INC0172,SAMSUNG,QM50RA,auto_match,ok,2365393,100.0,16.666666666666657,2365393.0,retailer_words,True,auto_match,False,INC0172,False,Samsung,QM50R-A 50in Commercial Display,
+INC0173,SHARP,PNLA652,auto_match,ok,2650023,100.0,14.285714285714278,2650023.0,clean,True,auto_match,False,INC0173,False,Sharp,PN-LA652,
+INC0174,I3-TECHNOLOGIES,I3TOUCHX398,auto_match,ok,3722022,100.0,9.090909090909093,3722022.0,clean,True,auto_match,False,INC0174,False,I3-Technologies,I3TOUCH X3-98,97.5
+INC0175,ACER,V277PB,auto_match,ok,3619580,100.0,9.090909090909093,3619580.0,hyphen_to_space,True,auto_match,False,INC0003,True,Acer,V277 PB,27.0
+INC0176,PHILIPS,243B9T,auto_match,ok,2378187,100.0,9.090909090909093,2378187.0,clean,True,auto_match,False,INC0176,False,Philips,243B9T,23.8
+INC0177,BENQ,SL6504D,auto_match,ok,3798840,100.0,7.692307692307693,3798840.0,lower,True,auto_match,False,INC0177,False,Benq,sl6504d,65.0
+INC0178,LG,65UL3J,auto_match,ok,2376300,100.0,16.666666666666657,2376300.0,brand_variant,True,auto_match,False,INC0178,False,LG Inc.,65UL3J-#,64.5
+INC0179,SHARP,PNME552,auto_match,ok,2638629,100.0,7.692307692307693,2638629.0,lower,True,auto_match,False,INC0179,False,Sharp,pn-me552,
+INC0180,SAMSUNG,QB55B,auto_match,ok,2390704,100.0,9.090909090909093,2390704.0,clean,True,auto_match,False,INC0095,True,Samsung,QB55B,54.6
+INC0181,BENQ,RE804FVT,review,size_conflict,3554628,94.11764705882352,0.0,3701882.0,duplicate_of_typo,False,review,False,,False,Benq,RE804FVT,97.5
+INC0182,SHARP,PNLB653,auto_match,ok,4586805,100.0,14.285714285714278,4586805.0,hyphen_to_space,True,auto_match,False,INC0182,False,Sharp,PN LB653,
+INC0183,PHILIPS,75BDL2050A,auto_match,ok,4729174,100.0,10.0,4729174.0,retailer_words,True,auto_match,False,INC0183,False,Philips,75BDL2050A 75in Commercial Display,
+INC0184,ELO,ET1509L,auto_match,ok,2631802,100.0,14.285714285714278,2631802.0,brand_variant,True,auto_match,False,INC0184,False,ELO Inc.,ET1509L,15.6
+INC0185,PHILIPS,65BDL4512D,auto_match,ok,4670174,100.0,10.0,4670174.0,clean,True,auto_match,False,INC0185,False,Philips,65BDL4512D,64.5
+INC0186,PHILIPS,50BDL4050Q,auto_match,ok,3998796,100.0,10.0,3998796.0,clean,True,auto_match,False,INC0186,False,Philips,50BDL4050Q,49.5
+INC0187,AOC,Q27E3UAM,auto_match,ok,2401670,100.0,14.285714285714278,2401670.0,brand_variant,True,auto_match,False,INC0187,False,AOC Inc.,Q27E3UAM,
+INC0188,MAXHUB,V6580,auto_match,ok,4725694,100.0,20.0,4725694.0,brand_variant,True,auto_match,False,INC0188,False,MAXHUB Inc.,V6580,64.5
+INC0189,SONY,FW43BZ35P,auto_match,ok,4511171,100.0,11.111111111111114,4511171.0,hyphen_to_space,True,auto_match,False,INC0189,False,Sony,FW 43BZ35P,43.0
+INC0190,A,55B95K,auto_match,ok,4586565,100.0,100.0,4586565.0,lower,True,auto_match,False,INC0190,False,A,55b95k,54.6
+INC0191,NEWLINE,TT6526Q,auto_match,ok,4586794,100.0,14.285714285714278,4586794.0,brand_variant,True,auto_match,False,INC0191,False,NEWLINE Inc.,TT-6526Q,
+INC0192,PHILIPS,65BDL4550D,auto_match,ok,2377868,100.0,10.0,2377868.0,brand_variant,True,auto_match,False,INC0192,False,PHILIPS Inc.,65BDL4550D,64.5
+INC0193,SHARP,PNE55,review,low_score,3998218,90.9090909090909,7.575757575757564,3998218.0,typo,True,review,False,,False,Sharp,PN-E55**,
+INC0194,V7,IFP6503V7PRO,auto_match,ok,2732722,100.0,8.333333333333343,2732722.0,lower,True,auto_match,False,INC0194,False,V7,ifp6503-v7pro,64.5
+INC0195,MAXHUB,V655S,auto_match,ok,3554648,100.0,20.0,3554648.0,hyphen_to_space,True,auto_match,False,INC0195,False,Maxhub,V655S,
+INC0196,A,98W82B,auto_match,ok,4713714,100.0,16.666666666666657,4713714.0,brand_variant,True,auto_match,False,INC0196,False,A Inc.,98W82B,
+INC0197,AHA,HYBRID7L65A2A,auto_match,ok,4515611,96.2962962962963,7.407407407407419,4515611.0,typo,True,auto_match,False,INC0197,False,Aha,HYBRID7-L65A2-A,64.5
+INC0198,SAMSUNG,WE65FX,auto_match,ok,4481388,100.0,16.666666666666657,4481388.0,duplicate_of_retailer_words,True,auto_match,False,INC0198,False,Samsung,WE65FX 65in Commercial Display,64.5
+INC0199,ASUS,PA32D,auto_match,ok,2405023,100.0,16.666666666666657,2405023.0,hyphen_to_space,True,auto_match,False,INC0199,False,Asus,PA32D,31.5
+INC0200,LENOVO,T27QS20,auto_match,ok,3624428,100.0,7.692307692307693,3624428.0,lower,True,auto_match,False,INC0200,False,Lenovo,t27qs-20,27.0
+INC0201,BENQ,SL8604D,auto_match,ok,4008619,100.0,7.692307692307693,4008619.0,brand_variant,True,auto_match,False,INC0201,False,BENQ Inc.,SL8604D,86.0
+INC0202,PHILIPS,279P1B,auto_match,ok,2397593,100.0,9.090909090909093,2397593.0,hyphen_to_space,True,auto_match,False,INC0024,True,Philips,279P1B,27.0
+INC0203,TRIUMPH BOARD,TRIUMPHBOARD65IFPBLACKG,review,ambiguous,4009045,100.0,4.347826086956516,4009045.0,brand_variant,True,review,False,,False,TRIUMPH BOARD Inc.,"TRIUMPH BOARD 65"" IFP BLACK G",64.5
+INC0204,SAMSUNG,S27HG3109AZORBLANK,auto_match,ok,4611834,100.0,5.555555555555557,4611834.0,retailer_words,True,auto_match,False,INC0204,False,Samsung,"S27HG31*** (* = 0-9, A-Z OR BLANK) 27in Commercial Display",27.0
+INC0205,AOC,K27U3AM,auto_match,ok,4046699,100.0,100.0,4046699.0,hyphen_to_space,True,auto_match,False,INC0205,False,Aoc,K27U3AM,
+INC0206,PHILIPS,86BDL3152E,auto_match,ok,3417891,100.0,10.0,3417891.0,retailer_words,True,auto_match,False,INC0149,True,Philips,86BDL3152E 86in Commercial Display,85.6
+INC0207,PHILIPS,98BDL4650D,auto_match,ok,2679763,100.0,10.0,2679763.0,lower,True,auto_match,False,INC0207,False,Philips,98bdl4650d,97.5
+INC0208,VIEWSONIC,VX1654,auto_match,ok,3619467,100.0,14.285714285714278,3619467.0,brand_variant,True,auto_match,False,INC0208,False,VIEWSONIC Inc.,VX1654,15.6
+INC0209,BENQ,SL8604K,auto_match,ok,4008620,100.0,7.692307692307693,4008620.0,brand_variant,True,auto_match,False,INC0209,False,BENQ Inc.,SL8604K,
+INC0210,CLEVERTOUCH,CLEVERTOUCH75PRIE,review,tail_variant,4718014,97.14285714285714,5.714285714285708,4718014.0,typo,True,auto_match,True,,False,Clevertouch,CLEVERTOUCH 75'' PRIE,
+INC0211,PROWISE TOUCHSCREEN TEN G3,PW1170750003,auto_match,ok,3387761,100.0,8.333333333333343,3387761.0,lower,True,auto_match,False,INC0211,False,Prowise Touchscreen Ten G3,pw.1.17075.0003,75.0
+INC0212,AHA,HYBRID70QD75A7,review,tail_variant,4515614,92.85714285714286,100.0,,not_in_master,False,auto_match,True,,False,Aha,HYBRID70-QD75A7,75.0
+INC0213,ACER,CB342CURV,auto_match,ok,2382149,100.0,5.882352941176478,2382149.0,retailer_words,True,auto_match,False,INC0213,False,Acer,CB342CUR_V 34in Commercial Display,34.0
+INC0214,BENQ,RE7504FV,auto_match,ok,3477621,100.0,5.882352941176478,3477621.0,brand_variant,True,auto_match,False,INC0214,False,BENQ Inc.,RE7504FV,75.0
+INC0215,VIEWSONIC,IN7521CXX,auto_match,ok,4481374,100.0,11.111111111111114,4481374.0,brand_variant,True,auto_match,False,INC0215,False,VIEWSONIC Inc.,IN7521C-XX,74.5
+INC0216,CLEAR TOUCH,6086A,auto_match,ok,2510052,100.0,20.0,2510052.0,hyphen_to_space,True,auto_match,False,INC0216,False,Clear Touch,6086A+,85.6
+INC0217,DABLIU,L1R146A,auto_match,ok,4514135,100.0,14.285714285714278,4514135.0,hyphen_to_space,True,auto_match,False,INC0217,False,Dabliu,L1R 146A,64.5
+INC0218,HORION,86K7A,auto_match,ok,4518560,100.0,20.0,4518560.0,lower,True,auto_match,False,INC0218,False,Horion,86k7a,86.0
+INC0219,SAMSUNG,LH24QBCEBGCXGO,auto_match,ok,2648747,100.0,7.142857142857139,2648747.0,retailer_words,True,auto_match,False,INC0219,False,Samsung,LH24QBCEBGCXGO 24in Commercial Display,23.8
+INC0220,SHARP,PNLB753,auto_match,ok,4586804,100.0,14.285714285714278,4586804.0,hyphen_to_space,True,auto_match,False,INC0220,False,Sharp,PN LB753,75.0
+INC0221,LG,29WQ500,auto_match,ok,2393270,100.0,14.285714285714278,2393270.0,lower,True,auto_match,False,INC0221,False,Lg,29wq500,28.7
+INC0222,ACER,EK251,auto_match,ok,3388104,100.0,9.090909090909093,3388104.0,hyphen_to_space,True,auto_match,False,INC0222,False,Acer,EK251,24.5
+INC0223,HISENSE,65WE6GED,auto_match,ok,4689394,100.0,100.0,4689394.0,lower,True,auto_match,False,INC0223,False,Hisense,65we6ge-d,64.5
+INC0224,HP,ENGAGE14,auto_match,ok,2369787,100.0,5.882352941176478,2369787.0,duplicate_of_lower,True,auto_match,False,INC0224,False,Hp,engage 14,14.0
+INC0225,ELO,ET5053L,auto_match,ok,2375594,100.0,14.285714285714278,2375594.0,clean,True,auto_match,False,INC0225,False,Elo,ET5053L,50.0
+INC0226,CLEVERTOUCH,CLEVERTOUCHMSERIES386,review,ambiguous,2697696,100.0,4.761904761904773,2697696.0,retailer_words,True,review,False,,False,Clevertouch,"CLEVERTOUCH M SERIES 3 86"" 86in Commercial Display",85.6
+INC0227,PRESTIGIO SOLUTIONS,PSMB018R862,auto_match,ok,4616214,100.0,9.090909090909093,4616214.0,retailer_words,True,auto_match,False,INC0227,False,Prestigio Solutions,PSMB018R862 86in Commercial Display,85.6
+INC0228,ASUS,MB16NCGE,auto_match,ok,4498535,100.0,100.0,4498535.0,lower,True,auto_match,False,INC0228,False,Asus,mb16ncge,
+INC0229,I3-TECHNOLOGIES,I3TOUCHX399,review,low_score,3722022,90.9090909090909,9.090909090909093,,not_in_master,False,review,False,,False,I3-Technologies,I3TOUCH X3-99,97.5
+INC0230,SAMSUNG,LH86WAFPLGCXZA,auto_match,ok,4481026,100.0,7.142857142857139,4481026.0,brand_variant,True,auto_match,False,INC0230,False,SAMSUNG Inc.,LH86WAFPLGCXZA,
+INC0231,VIVITEK,BK752I,auto_match,ok,3361122,100.0,16.666666666666657,3361122.0,lower,True,auto_match,False,INC0231,False,Vivitek,bk752i,
+INC0232,SONY,FW43BZ350,review,ambiguous,4511171,88.88888888888889,0.0,,not_in_master,False,review,False,,False,Sony,FW-43BZ350,43.0
+INC0233,NEWLINE,XRT43XXXXXXX,auto_match,ok,4728954,100.0,16.666666666666657,4728954.0,clean,True,auto_match,False,INC0233,False,Newline,XRT-43XXXXXXX,42.5
+INC0234,ELO,ET3203L,auto_match,ok,2367127,100.0,14.285714285714278,2367127.0,brand_variant,True,auto_match,False,INC0234,False,ELO Inc.,ET3203L,31.5
+INC0235,LG,65UH7Q,auto_match,ok,4519374,100.0,16.666666666666657,4519374.0,brand_variant,True,auto_match,False,INC0235,False,LG Inc.,65UH7Q-#,64.5
+INC0236,PLANAR,SLP55,auto_match,ok,3722075,100.0,9.090909090909093,3722075.0,retailer_words,True,auto_match,False,INC0236,False,Planar,SLP55 55in Commercial Display,54.6
+INC0237,EMOTIONS,EMHP65AA2CV982,auto_match,ok,3425491,100.0,7.142857142857139,3425491.0,lower,True,auto_match,False,INC0237,False,Emotions,em-hp65aa2cv982,64.5
+INC0238,LG,75UH7,review,ambiguous,3813000,90.9090909090909,0.0,4520427.0,duplicate_of_typo,False,review,False,,False,Lg,75UH7-#,74.5
+INC0239,NEWLINE,STV98XXXXXXXXX,review,ambiguous,3798709,100.0,3.448275862068968,3798709.0,retailer_words,True,review,False,,False,Newline,STV-98XXXXXXXXX 98in Commercial Display,
+INC0240,SHARP,PNM982,auto_match,ok,4480568,100.0,7.692307692307693,4480568.0,duplicate_of_retailer_words,True,auto_match,False,INC0240,False,Sharp,PN-M982 98in Commercial Display,97.5
+INC0241,LG,17MT708,review,tail_variant,3892572,92.3076923076923,100.0,,not_in_master,False,auto_match,True,,False,Lg,17MT708,17.0
+INC0242,PROWISE TOUCHSCREEN TEN G3,PW1170980003,auto_match,ok,3436350,100.0,8.333333333333343,3436350.0,lower,True,auto_match,False,INC0242,False,Prowise Touchscreen Ten G3,pw.1.17098.0003,97.5
+INC0243,ASUS,PA32QCVY,auto_match,ok,4005897,100.0,12.5,4005897.0,hyphen_to_space,True,auto_match,False,INC0243,False,Asus,PA32QCVY,31.5
+INC0244,LENOVO,E244R,auto_match,ok,4016384,100.0,20.0,4016384.0,brand_variant,True,auto_match,False,INC0244,False,LENOVO Inc.,E24-4R,23.8
+INC0245,PLANAR,VM55MXM2,auto_match,ok,2386148,100.0,100.0,2386148.0,lower,True,auto_match,False,INC0245,False,Planar,vm55mx-m2,54.6
+INC0246,VIEWSONIC,IFP98502,review,low_score,2377992,87.5,7.5,,not_in_master,False,review,False,,False,Viewsonic,IFP9850-2,97.5
+INC0247,CLEAR TOUCH,7086XT,auto_match,ok,2406090,100.0,16.666666666666657,2406090.0,clean,True,auto_match,False,INC0247,False,Clear Touch,7086XT,
+INC0248,LENOVO,E2240,auto_match,ok,4049676,100.0,20.0,4049676.0,retailer_words,True,auto_match,False,INC0248,False,Lenovo,E22-40 22in Commercial Display,21.5
+INC0249,AOC,Q27P2Q,auto_match,ok,2380644,100.0,16.666666666666657,2380644.0,lower,True,auto_match,False,INC0249,False,Aoc,q27p2q,
+INC0250,PHILIPS,55BDL3207X,auto_match,ok,2395718,100.0,10.0,2395718.0,duplicate_of_retailer_words,True,auto_match,False,INC0109,True,Philips,55BDL3207X 55in Commercial Display,54.6
+INC0251,HISENSE,86GM5,auto_match,ok,2765436,100.0,20.0,2765436.0,lower,True,auto_match,False,INC0099,True,Hisense,86gm5++,85.6
+INC0252,ASROCK,CL27FFB,auto_match,ok,4437618,100.0,6.666666666666671,4437618.0,hyphen_to_space,True,auto_match,False,INC0252,False,Asrock,CL27FFB,27.0
+INC0253,NEWLINE,TT7523C,auto_match,ok,3398259,100.0,12.5,3398259.0,typo,True,auto_match,False,INC0253,False,Newline,TT7523C,
+INC0254,ACER,MK221QC,auto_match,ok,4005741,100.0,23.07692307692308,4005741.0,retailer_words,True,auto_match,False,INC0080,True,Acer,MK221Q_C 22in Commercial Display,21.5
+INC0255,TRAULX,TX65P,auto_match,ok,3554020,100.0,20.0,3554020.0,lower,True,auto_match,False,INC0255,False,Traulx,tx65p,
+INC0256,TRIUMPH BOARD,TRIUMPHBOARD98IFPBLACKPRO,review,ambiguous,4517798,100.0,4.0,4517798.0,brand_variant,True,review,False,,False,TRIUMPH BOARD Inc.,"TRIUMPH BOARD 98"" IFP BLACK PRO",
+INC0257,SHARP,PNE439,auto_match,ok,3891926,100.0,16.666666666666657,3891926.0,lower,True,auto_match,False,INC0257,False,Sharp,pn-e439**,43.0
+INC0258,SONY,FW85BZ401,review,low_score,4510599,88.88888888888889,11.1111111111111,,not_in_master,False,review,False,,False,Sony,FW-85BZ401,85.0
+INC0259,HP,ENGAGE14,auto_match,ok,2369787,100.0,5.882352941176478,2369787.0,retailer_words,True,auto_match,False,INC0224,True,Hp,ENGAGE 14 14in Commercial Display,
+INC0260,SAMSUNG,QB75BN,auto_match,ok,2396894,100.0,16.666666666666657,2396894.0,lower,True,auto_match,False,INC0260,False,Samsung,qb75b-n,74.6
+INC0261,PLANAR,BLANK,auto_match,ok,4520418,100.0,16.666666666666657,4520418.0,hyphen_to_space,True,auto_match,False,INC0070,True,Planar,BLANK,37.5
+INC0262,CLEVERTOUCH,CLEVERTOUCHIMPACT65,auto_match,ok,2347835,100.0,5.263157894736835,2347835.0,hyphen_to_space,True,auto_match,False,INC0262,False,Clevertouch,"CLEVERTOUCH IMPACT 65""",
+INC0263,BENQ,RE7504D,auto_match,ok,3477614,100.0,6.666666666666671,3477614.0,clean,True,auto_match,False,INC0263,False,Benq,RE7504D,75.0
+INC0264,I3CONNECT,A4NT55,auto_match,ok,4616754,100.0,100.0,4616754.0,retailer_words,True,auto_match,False,INC0264,False,I3Connect,A4-NT-55 55in Commercial Display,54.6
+INC0265,RICOH,RICOHINTERACTIVEWHITEBOARDA8610,review,ambiguous,3555515,100.0,3.225806451612897,3555515.0,hyphen_to_space,True,review,False,,False,Ricoh,RICOH INTERACTIVE WHITEBOARD A8610,
+INC0266,BENQ,RE6504FVE,auto_match,ok,3477640,100.0,5.882352941176478,3477640.0,retailer_words,True,auto_match,False,INC0266,False,Benq,RE6504FVE 65in Commercial Display,65.0
+INC0267,PHILIPS,75BL4152E,auto_match,ok,3417504,94.73684210526316,10.5263157894737,3417504.0,typo,True,auto_match,False,INC0267,False,Philips,75BL4152E,74.5
+INC0268,BENQ,P2770U,auto_match,ok,4512658,92.3076923076923,15.384615384615387,4512658.0,typo,True,auto_match,False,INC0268,False,Benq,P2770U,
+INC0269,AE TOUCH TECHNOLOGIES,AES65,auto_match,ok,2400222,100.0,20.0,2400222.0,hyphen_to_space,True,auto_match,False,INC0269,False,Ae Touch Technologies,AES 65,64.5
+INC0270,ELO,ET1304LS,auto_match,ok,3550215,100.0,5.882352941176478,3550215.0,lower,True,auto_match,False,INC0270,False,Elo,et1304ls,13.3
+INC0271,PHILIPS,65BDL6017P,auto_match,ok,4008533,100.0,10.0,4008533.0,clean,True,auto_match,False,INC0271,False,Philips,65BDL6017P,64.5
+INC0272,ACER,CB242YV,auto_match,ok,2353657,100.0,7.692307692307693,2353657.0,lower,True,auto_match,False,INC0272,False,Acer,cb242y_v,23.8
+INC0273,SAMSUNG,QB50B,auto_match,ok,2390702,100.0,9.090909090909093,2390702.0,hyphen_to_space,True,auto_match,False,INC0273,False,Samsung,QB50B,49.5
+INC0274,BENQ,RE7504FVB,auto_match,ok,3477622,100.0,5.882352941176478,3477622.0,retailer_words,True,auto_match,False,INC0274,False,Benq,RE7504FVB 75in Commercial Display,
+INC0275,BENQ,RE7505AH,auto_match,ok,4586214,100.0,12.5,4586214.0,clean,True,auto_match,False,INC0275,False,Benq,RE7505AH,75.0
+INC0276,VIEWSONIC,IFP55G1,auto_match,ok,2732801,100.0,6.666666666666671,2732801.0,brand_variant,True,auto_match,False,INC0276,False,VIEWSONIC Inc.,IFP55G1,54.6
+INC0277,SHARP,PNP656,auto_match,ok,3891942,100.0,16.666666666666657,3891942.0,retailer_words,True,auto_match,False,INC0277,False,Sharp,PN-P656 65in Commercial Display,
+INC0278,HUAWEI,IHK375S,auto_match,ok,4612934,100.0,100.0,4612934.0,clean,True,auto_match,False,INC0278,False,Huawei,IHK3-75S*,75.0
+INC0279,V7,IFP8603V7PRO,auto_match,ok,2732692,100.0,8.333333333333343,2732692.0,brand_variant,True,auto_match,False,INC0279,False,V7 Inc.,IFP8603-V7PRO,
+INC0280,BENQ,RE9805AC3,auto_match,ok,4731477,100.0,5.882352941176478,4731477.0,hyphen_to_space,True,auto_match,False,INC0280,False,Benq,RE9805AC3,98.0
+INC0281,SHARP,DDEA241W,auto_match,ok,4020890,100.0,5.882352941176478,4020890.0,retailer_words,True,auto_match,False,INC0281,False,Sharp,DD-EA241W 24in Commercial Display,
+INC0282,VIEWSONIC,VX3818C,auto_match,ok,3892665,100.0,100.0,3892665.0,retailer_words,True,auto_match,False,INC0282,False,Viewsonic,VX3818C 38in Commercial Display,37.5
+INC0283,ONESCREEN,CORE86,auto_match,ok,4439363,100.0,16.666666666666657,4439363.0,hyphen_to_space,True,auto_match,False,INC0283,False,Onescreen,CORE 86,85.6
+INC0284,EMOTIONS,EMHP75AA2CV982,auto_match,ok,3436182,100.0,7.142857142857139,3436182.0,retailer_words,True,auto_match,False,INC0284,False,Emotions,EM-HP75AA2CV982 75in Commercial Display,74.5
+INC0285,BENQ,RE9804FVT,auto_match,ok,3701882,100.0,5.882352941176478,3701882.0,hyphen_to_space,True,auto_match,False,INC0285,False,Benq,RE9804FVT,97.5
+INC0286,VIVITEK,B863I,review,low_score,4012733,90.9090909090909,100.0,4012733.0,typo,True,review,False,,False,Vivitek,B863I,
+INC0287,ELO,E3204L,auto_match,ok,3360619,92.3076923076923,15.384615384615387,3360619.0,typo,True,auto_match,False,INC0287,False,Elo,E3204L,31.5
+INC0288,PHILIPS,98BDL5050D,auto_match,ok,4499092,100.0,10.0,4499092.0,retailer_words,True,auto_match,False,INC0063,True,Philips,98BDL5050D 98in Commercial Display,97.5
+INC0289,BENQ,GW24909,review,ambiguous,2839004,92.3076923076923,0.0,,not_in_master,False,review,False,,False,Benq,GW2490-9,23.8
+INC0290,BENQ,RE703,review,low_score,2398261,90.9090909090909,7.575757575757564,2398261.0,typo,True,review,False,,False,Benq,RE703,75.0
+INC0291,TCL,PID32P38M,auto_match,ok,4520187,100.0,11.111111111111114,4520187.0,retailer_words,True,auto_match,False,INC0291,False,Tcl,PID32P38M 32in Commercial Display,31.5
+INC0292,SAMSUNG,LH50QBREBGCXGO,auto_match,ok,2364777,100.0,7.142857142857139,2364777.0,lower,True,auto_match,False,INC0292,False,Samsung,lh50qbrebgcxgo,49.5
+INC0293,SYNETECH,G7576,auto_match,ok,4576922,100.0,100.0,4576922.0,clean,True,auto_match,False,INC0293,False,Synetech,G7576,
+INC0294,HISENSE,55DM66G,auto_match,ok,4595614,100.0,14.285714285714278,4595614.0,clean,True,auto_match,False,INC0294,False,Hisense,55DM66G,
+INC0295,PLANAR,SLP43T,auto_match,ok,3721943,100.0,9.090909090909093,3721943.0,lower,True,auto_match,False,INC0295,False,Planar,slp43-t,42.5
+INC0296,WEONEX,WXWB08622H,auto_match,ok,3892614,100.0,10.0,3892614.0,retailer_words,True,auto_match,False,INC0006,True,Weonex,WX-WB08622H 86in Commercial Display,85.6
+INC0297,PHILIPS,242B1TC,auto_match,ok,2371588,100.0,14.285714285714278,2371588.0,brand_variant,True,auto_match,False,INC0012,True,PHILIPS Inc.,242B1TC,
+INC0298,ACER,V277KL1,auto_match,ok,4437497,100.0,16.666666666666657,4437497.0,clean,True,auto_match,False,INC0298,False,Acer,V277K L1,
+INC0299,PLANAR,URP652,auto_match,ok,4481335,100.0,16.666666666666657,4481335.0,hyphen_to_space,True,auto_match,False,INC0299,False,Planar,URP652,
+INC0300,PLANAR,URP752YYY7,review,low_score,4481333,90.0,10.0,,not_in_master,False,review,False,,False,Planar,URP752YYY7,74.5
+INC0301,AOC,24B2XD,auto_match,ok,2369688,100.0,16.666666666666657,2369688.0,duplicate_of_brand_variant,True,auto_match,False,INC0301,False,AOC Inc.,24B2XD,23.8
+INC0302,ACER,KA272,auto_match,ok,3629529,100.0,100.0,3629529.0,retailer_words,True,auto_match,False,INC0302,False,Acer,KA272 27in Commercial Display,27.0
+INC0303,PROMETHEAN,AP10B75,auto_match,ok,3813041,100.0,14.285714285714278,3813041.0,clean,True,auto_match,False,INC0303,False,Promethean,AP10-B75,74.6
+INC0304,PHILIPS,65BDL3152E,auto_match,ok,3417892,100.0,10.0,3417892.0,clean,True,auto_match,False,INC0304,False,Philips,65BDL3152E,64.5
+INC0305,SONY,FW65BZ35P,auto_match,ok,4510459,100.0,11.111111111111114,4510459.0,brand_variant,True,auto_match,False,INC0002,True,SONY Inc.,FW-65BZ35P,
+INC0306,ACER,V247YQ,auto_match,ok,2398326,100.0,9.090909090909093,2398326.0,hyphen_to_space,True,auto_match,False,INC0306,False,Acer,V247Y_Q,
+INC0307,PHILIPS,55BDL3650Q,review,ambiguous,2448376,100.0,4.761904761904773,2448376.0,lower,True,review,False,,False,Philips,55bdl3650q,55.0
+INC0308,BENQ,RE8604D,auto_match,ok,3477645,100.0,6.666666666666671,3477645.0,brand_variant,True,auto_match,False,INC0308,False,BENQ Inc.,RE8604D,
+INC0309,LOEWE,STELLAR77,escalate,unknown_brand,,0.0,,4520178.0,hyphen_to_space,False,escalate,False,,False,Loewe.,STELLAR 77,76.7
+INC0310,BENQ,GW290C,review,ambiguous,4481299,92.3076923076923,0.0,4481299.0,typo,True,review,False,,False,Benq,GW290C,23.8
+INC0311,NEWLINE,TT7526Q,auto_match,ok,4586793,100.0,14.285714285714278,4586793.0,retailer_words,True,auto_match,False,INC0311,False,Newline,TT-7526Q 75in Commercial Display,74.6
+INC0312,HP,HP52PM,review,ambiguous,3543841,92.3076923076923,0.0,3543841.0,typo,True,review,False,,False,Hp,HP 52PM,27.0
+INC0313,NEWLINE,STV11524PLUS,auto_match,ok,4012675,100.0,8.333333333333343,4012675.0,clean,True,auto_match,False,INC0313,False,Newline,STV-11524-PLUS,114.5
+INC0314,MAXHUB,V755S,auto_match,ok,3554645,100.0,20.0,3554645.0,hyphen_to_space,True,auto_match,False,INC0314,False,Maxhub,V755S,74.5
+INC0315,"INGSCREEN, AVACOM",IS11018,auto_match,ok,3891890,100.0,100.0,3891890.0,retailer_words,True,auto_match,False,INC0315,False,"Ingscreen, Avacom",IS-11018 75in Commercial Display,75.0
+INC0316,PLANAR,PVE27F,auto_match,ok,4743234,100.0,16.666666666666657,4743234.0,lower,True,auto_match,False,INC0316,False,Planar,pve27f,
+INC0317,SMART,SBIDMX275PV5,review,ambiguous,3417952,100.0,4.347826086956516,3417952.0,lower,True,review,False,,False,Smart,sbid-mx275p-v5,
+INC0318,VIEWSONIC,VG24511B,auto_match,ok,4020703,100.0,12.5,4020703.0,retailer_words,True,auto_match,False,INC0318,False,Viewsonic,VG2451-1B 24in Commercial Display,
+INC0319,CLEVERTOUCH,CLEVERTOUCH86IMPACTPLUS2CLEVERTOUCH86UXPRO2,auto_match,ok,2378337,100.0,9.302325581395337,2378337.0,lower,True,auto_match,False,INC0319,False,Clevertouch,"clevertouch 86"" impact plus 2, clevertouch 86"" ux pro 2",85.6
+INC0320,CLEVERTOUCH,CLEVRTOUCH75UXPRO2,auto_match,ok,2378340,97.2972972972973,13.963963963963963,2378340.0,duplicate_of_typo,True,auto_match,False,INC0058,True,Clevertouch,"CLEVRTOUCH 75"" UX PRO 2",74.5
+INC0321,PHILIPS,243B90,review,low_score,2353093,90.9090909090909,7.575757575757564,,not_in_master,False,review,False,,False,Philips,243B90,23.8
+INC0322,ACER,CB342CURA,auto_match,ok,4481482,100.0,5.882352941176478,4481482.0,hyphen_to_space,True,auto_match,False,INC0322,False,Acer,CB342CUR_A,
+INC0323,JANCIS,SLM06506,review,low_score,3942847,87.5,12.5,,not_in_master,False,review,False,,False,Jancis,SL-M06506,64.5
+INC0324,DELL,P6524QTT,auto_match,ok,2407041,100.0,12.5,2407041.0,hyphen_to_space,True,auto_match,False,INC0324,False,Dell,P6524QTT,
+INC0325,SHARP,PNME502,auto_match,ok,2668044,100.0,7.692307692307693,2668044.0,brand_variant,True,auto_match,False,INC0325,False,SHARP Inc.,PN-ME502,49.5
+INC0326,ORBYS,TS1375,auto_match,ok,4020765,100.0,16.666666666666657,4020765.0,brand_variant,True,auto_match,False,INC0326,False,ORBYS Inc.,TS1375,75.0
+INC0327,CLEVERTOUCH,IMPACTLUX265INCH,auto_match,ok,3627167,100.0,6.25,3627167.0,hyphen_to_space,True,auto_match,False,INC0327,False,Clevertouch,IMPACT LUX 2 65 INCH,64.5
+INC0328,DELL,E2726HMO,auto_match,ok,4727874,100.0,12.5,4727874.0,clean,True,auto_match,False,INC0328,False,Dell,E2726HMO,27.0
+INC0329,SAMSUNG,LH50QBCEBGCXZA,auto_match,ok,2631779,100.0,7.142857142857139,2631779.0,retailer_words,True,auto_match,False,INC0329,False,Samsung,LH50QBCEBGCXZA 50in Commercial Display,
+INC0330,VIEWSONIC,VG3457CV,auto_match,ok,3554018,100.0,20.0,3554018.0,brand_variant,True,auto_match,False,INC0330,False,VIEWSONIC Inc.,VG3457CV,
+INC0331,BENQ,GW2490L,auto_match,ok,2839004,100.0,6.666666666666671,2839004.0,clean,True,auto_match,False,INC0331,False,Benq,GW2490-L,23.8
+INC0332,EURODIDACTICA,EURODIDACTICAIM65A,auto_match,ok,3629696,100.0,100.0,3629696.0,retailer_words,True,auto_match,False,INC0332,False,Eurodidactica,EURODIDACTICA IM65A 65in Commercial Display,65.0
+INC0333,DELL,P2426E,auto_match,ok,4572943,100.0,7.692307692307693,4572943.0,duplicate_of_brand_variant,True,auto_match,False,INC0333,False,DELL Inc.,P2426E,24.1
+INC0334,OPTOMA,181RK,review,low_score,4510240,90.9090909090909,100.0,4510240.0,typo,True,review,False,,False,Optoma,181RK,85.6
+INC0335,HORION,65P6A65CANBEANYALPHANUMERICCHARATERSYMBOLORBLANK,review,ambiguous,4016303,98.96907216494846,4.123711340206199,4016303.0,typo,True,review,False,,False,Horion,"65P6A;****65*********(* CAN BE ANY ALPHANUMERIC CHARATER, SYMBOL OR BLANK)",65.0
+INC0336,ACER,CB272UV,auto_match,ok,2357759,100.0,7.692307692307693,2357759.0,brand_variant,True,auto_match,False,INC0336,False,ACER Inc.,CB272U_V,27.0
+INC0337,BENQ,SL430D,review,tail_variant,3798658,92.3076923076923,8.974358974358964,3798658.0,typo,True,auto_match,True,,False,Benq,SL430D,43.0
+INC0338,LG,1MT70,review,low_score,3892572,90.9090909090909,100.0,3892572.0,typo,True,review,False,,False,Lg,1MT70*,17.0
+INC0339,NEWLINE,T8624ZPRO,auto_match,ok,3627015,94.73684210526316,10.5263157894737,3627015.0,typo,True,auto_match,False,INC0339,False,Newline,T-8624ZPRO,
+INC0340,SAMSUNG,LH5WMFWBGCXZA,review,size_conflict,4518039,96.2962962962963,0.0,4518040.0,typo,False,review,False,,False,Samsung,LH5WMFWBGCXZA,64.5
+INC0341,SAMSUNG,QM55B,auto_match,ok,2390706,100.0,9.090909090909093,2390706.0,hyphen_to_space,True,auto_match,False,INC0341,False,Samsung,QM55B,
+INC0342,DELL,E2020H,auto_match,ok,2346783,100.0,16.666666666666657,2346783.0,hyphen_to_space,True,auto_match,False,INC0342,False,Dell,E2020H,
+INC0343,BENQ,RP6504,auto_match,ok,2732217,100.0,16.666666666666657,2732217.0,clean,True,auto_match,False,INC0343,False,Benq,RP6504*,
+INC0344,PHILIPS,75BDL4050Q,auto_match,ok,4497686,100.0,10.0,4497686.0,hyphen_to_space,True,auto_match,False,INC0344,False,Philips,75BDL4050Q,
+INC0345,AOC,24B2XD,auto_match,ok,2369688,100.0,16.666666666666657,2369688.0,clean,True,auto_match,False,INC0301,True,Aoc,24B2XD,23.8
+INC0346,MAXHUB,T8650,auto_match,ok,4012740,100.0,20.0,4012740.0,retailer_words,True,auto_match,False,INC0346,False,Maxhub,T8650 86in Commercial Display,85.6
+INC0347,BENQ,SH6504C,auto_match,ok,3814671,100.0,7.692307692307693,3814671.0,clean,True,auto_match,False,INC0347,False,Benq,SH6504C,65.0
+INC0348,SAMSUNG,LH55QMCEBGCXGO,auto_match,ok,2507631,100.0,7.142857142857139,2507631.0,hyphen_to_space,True,auto_match,False,INC0348,False,Samsung,LH55QMCEBGCXGO,
+INC0349,BENQ,NE650017,review,tail_variant,4517404,93.33333333333333,5.833333333333329,,not_in_master,False,auto_match,True,,False,Benq,NE650017,65.0
+INC0350,VIEWSONIC,VX1754,auto_match,ok,3557085,100.0,16.666666666666657,3557085.0,brand_variant,True,auto_match,False,INC0017,True,VIEWSONIC Inc.,VX1754,17.3
+INC0351,BOXLIGHT,MIMIODISPLAYPRO654,auto_match,ok,2378582,100.0,5.555555555555557,2378582.0,hyphen_to_space,True,auto_match,False,INC0351,False,Boxlight,MIMIODISPLAY PRO 654,
+INC0352,SONY,FW43BZ30P,auto_match,ok,4511297,100.0,11.111111111111114,4511297.0,retailer_words,True,auto_match,False,INC0352,False,Sony,FW-43BZ30P 43in Commercial Display,
+INC0353,CLEVERTOUCH,CLEVERTOUCH65CORE,auto_match,ok,4656914,100.0,5.882352941176478,4656914.0,hyphen_to_space,True,auto_match,False,INC0353,False,Clevertouch,"CLEVERTOUCH 65"" CORE",64.5
+INC0354,BENQ,RE7504FB,auto_match,ok,3477617,100.0,5.882352941176478,3477617.0,clean,True,auto_match,False,INC0354,False,Benq,RE7504FB,
+INC0355,MAXHUB,ND43CMB,auto_match,ok,4514478,100.0,100.0,4514478.0,clean,True,auto_match,False,INC0355,False,Maxhub,ND43CMB,42.5
+INC0356,BENQ,SH7504T,auto_match,ok,3814662,100.0,7.692307692307693,3814662.0,brand_variant,True,auto_match,False,INC0356,False,BENQ Inc.,SH7504T,75.0
+INC0357,ADVANTOUCH,NX11OVW800Q65,auto_match,ok,4437485,100.0,7.692307692307693,4437485.0,brand_variant,True,auto_match,False,INC0357,False,ADVANTOUCH Inc.,NX11-OVW800Q-65,65.0
+INC0358,SONY,FW50BZ35P,auto_match,ok,4511172,100.0,11.111111111111114,4511172.0,lower,True,auto_match,False,INC0358,False,Sony,fw-50bz35p,50.0
+INC0359,DABLIU,E13LC86H8,auto_match,ok,2507837,100.0,11.111111111111114,2507837.0,duplicate_of_lower,True,auto_match,False,INC0135,True,Dabliu,e13l-c86h8,86.0
+INC0360,MSI,MODERNMD2712P9,review,tail_variant,2636071,96.2962962962963,7.407407407407419,,not_in_master,False,auto_match,True,,False,Msi,MODERN MD2712P9,27.0
+INC0361,DABLIU,DBLWEE86540T4K,auto_match,ok,2350131,100.0,7.142857142857139,2350131.0,brand_variant,True,auto_match,False,INC0361,False,DABLIU Inc.,DBLWE-E8-65-40T-4K,64.5
+INC0362,BENQ,SL604K,review,ambiguous,3798841,92.3076923076923,0.0,3798841.0,typo,True,review,False,,False,Benq,SL604K,
+INC0363,LG,27BP45YP,auto_match,ok,2401258,100.0,12.5,2401258.0,lower,True,auto_match,False,INC0363,False,Lg,27bp45yp-*,27.0
+INC0364,PLANAR,URP752YYYY,auto_match,ok,4481333,100.0,10.0,4481333.0,hyphen_to_space,True,auto_match,False,INC0364,False,Planar,URP752YYYY,74.5
+INC0365,SONY,FW75Z35P,auto_match,ok,4510596,94.11764705882352,11.764705882352942,4510596.0,typo,True,auto_match,False,INC0365,False,Sony,FW-75Z35P,75.0
+INC0366,PHILIPS,27E2F790D,review,tail_variant,4596074,94.73684210526316,5.847953216374279,4596074.0,typo,True,auto_match,True,,False,Philips,27E2F790D,27.0
+INC0367,BENQ,RE860B,review,ambiguous,2369699,92.3076923076923,0.0,4623335.0,typo,False,review,False,,False,Benq,RE860B,86.0
+INC0368,TADI,TADITOUCH265,auto_match,ok,4015921,100.0,8.333333333333343,4015921.0,lower,True,auto_match,False,INC0368,False,Tadi,tadi touch 2 65,
+INC0369,ADVANTOUCH,NX11OVW800Q86,auto_match,ok,4437486,100.0,7.692307692307693,4437486.0,clean,True,auto_match,False,INC0369,False,Advantouch,NX11-OVW800Q-86,86.0
+INC0370,BENQ,RE8603AE,auto_match,ok,2635907,100.0,6.666666666666671,2635907.0,retailer_words,True,auto_match,False,INC0370,False,Benq,RE8603AE 86in Commercial Display,
+INC0371,VIEWSONIC,CDE92UW,auto_match,ok,3542669,100.0,100.0,3542669.0,hyphen_to_space,True,auto_match,False,INC0371,False,Viewsonic,CDE92UW,91.5
+INC0372,TCL,TE32O,auto_match,ok,4520185,100.0,20.0,4520185.0,duplicate_of_clean,True,auto_match,False,INC0110,True,Tcl,TE32O,31.5
+INC0373,BENQ,RE7504FT,auto_match,ok,3554619,100.0,5.882352941176478,3554619.0,hyphen_to_space,True,auto_match,False,INC0373,False,Benq,RE7504FT,75.0
+INC0374,PHILIPS,55BDL32071,review,low_score,2395718,90.0,10.0,,not_in_master,False,review,False,,False,Philips,55BDL32071,54.6
+INC0375,ASUS,PA27QVG,auto_match,ok,2354478,93.33333333333333,13.333333333333329,2354478.0,typo,True,auto_match,False,INC0375,False,Asus,PA27QV-G,27.0
+INC0376,I3-TECHNOLOGIES,I3TOUCHX365,auto_match,ok,3531028,100.0,9.090909090909093,3531028.0,hyphen_to_space,True,auto_match,False,INC0376,False,I3-Technologies,I3TOUCH X3 65,64.5
+INC0377,LENOVO,A1238FT0,auto_match,ok,2374763,94.11764705882352,11.764705882352942,2374763.0,typo,True,auto_match,False,INC0377,False,Lenovo,A1238FT0,23.8
+INC0378,ACER,UT242YB,auto_match,ok,2406930,100.0,7.692307692307693,2406930.0,brand_variant,True,auto_match,False,INC0378,False,ACER Inc.,UT242Y_B,23.8
+INC0379,LG,65UM5N,auto_match,ok,2494909,100.0,16.666666666666657,2494909.0,clean,True,auto_match,False,INC0379,False,Lg,65UM5N-#,64.5
+INC0380,PHILIPS,43BDL2050A,auto_match,ok,4587245,100.0,20.0,4587245.0,clean,True,auto_match,False,INC0380,False,Philips,43BDL2050A,42.5
+INC0381,LG,65UP5Q,auto_match,ok,4005965,100.0,16.666666666666657,4005965.0,hyphen_to_space,True,auto_match,False,INC0381,False,Lg,65UP5Q #,64.5
+INC0382,VIEWSONIC,IFP6535,auto_match,ok,4518563,100.0,14.285714285714278,4518563.0,lower,True,auto_match,False,INC0382,False,Viewsonic,ifp6535,
+INC0383,LENOVO,A22315QT0,auto_match,ok,2399493,100.0,11.111111111111114,2399493.0,hyphen_to_space,True,auto_match,False,INC0383,False,Lenovo,A22315QT0,31.5
+INC0384,SCEPTRE,E246B1653PT,auto_match,ok,2359684,100.0,100.0,2359684.0,retailer_words,True,auto_match,False,INC0384,False,Sceptre,E246B-1653PT 24in Commercial Display,23.8
+INC0385,LG,24BN55Y4,review,ambiguous,2358116,87.5,0.0,,not_in_master,False,review,False,,False,Lg,24BN55Y4,23.8
+INC0386,AHA,HYBRID70QD75A4,auto_match,ok,4515614,100.0,7.142857142857139,4515614.0,clean,True,auto_match,False,INC0386,False,Aha,HYBRID70-QD75A4,75.0
+INC0387,LG,65UL3J7,review,tail_variant,2376300,92.3076923076923,15.384615384615387,,not_in_master,False,auto_match,True,,False,Lg,65UL3J-7,64.5
+INC0388,PLANAR,URW105EROT,auto_match,ok,2635698,100.0,25.0,2635698.0,lower,True,auto_match,False,INC0388,False,Planar,urw105-ero-t,105.0
+INC0389,LG,55UH7Q,auto_match,ok,4499036,100.0,16.666666666666657,4499036.0,retailer_words,True,auto_match,False,INC0389,False,Lg,55UH7Q-# 55in Commercial Display,54.6
+INC0390,SONY,FW75BZ40P,auto_match,ok,4510598,100.0,11.111111111111114,4510598.0,clean,True,auto_match,False,INC0390,False,Sony,FW-75BZ40P,75.0
+INC0391,NEWLINE,TT8623QAS,auto_match,ok,2636132,100.0,11.111111111111114,2636132.0,clean,True,auto_match,False,INC0391,False,Newline,TT-8623QAS,86.0
+INC0392,MAXHUB,ND75CM6,review,low_score,4514474,85.71428571428572,100.0,,not_in_master,False,review,False,,False,Maxhub,ND75CM6,74.5
+INC0393,PHILIPS,75BDL351Q,review,tail_variant,2402954,94.73684210526316,10.5263157894737,2402954.0,typo,True,auto_match,True,,False,Philips,75BDL351Q,
+INC0394,SHARP,PLA752,auto_match,ok,2650024,92.3076923076923,15.384615384615387,2650024.0,typo,True,auto_match,False,INC0394,False,Sharp,P-LA752,75.0
+INC0395,EMOTIONS,EMHP65AA27BDZ3576,auto_match,ok,4572871,100.0,100.0,4572871.0,brand_variant,True,auto_match,False,INC0395,False,EMOTIONS Inc.,EM-HP65AA27BDZ3576,64.5
+INC0396,VIEWSONIC,IFP98504,auto_match,ok,2377992,100.0,20.0,2377992.0,lower,True,auto_match,False,INC0396,False,Viewsonic,ifp9850-4,
+INC0397,AHA,HYBRIDQ012A,review,size_conflict,4515483,95.65217391304348,0.0,4515853.0,duplicate_of_typo,False,review,False,,False,Aha,HYBRID-Q012A,74.5
+INC0398,ASUS,VA24DQP,auto_match,ok,2359678,100.0,6.666666666666671,2359678.0,hyphen_to_space,True,auto_match,False,INC0398,False,Asus,VA24DQ P,23.8
+INC0399,NEWLINE,TT8626Q,auto_match,ok,4586827,100.0,14.285714285714278,4586827.0,lower,True,auto_match,False,INC0399,False,Newline,tt-8626q,
+INC0400,PLANAR,URP752YYYY,auto_match,ok,4481333,100.0,10.0,4481333.0,duplicate_of_retailer_words,True,auto_match,False,INC0364,True,Planar,URP752YYYY 75in Commercial Display,74.5
+INC0401,VIEWSONIC,CDE654XX,auto_match,ok,4481376,94.11764705882352,11.764705882352942,4481376.0,typo,True,auto_match,False,INC0401,False,Viewsonic,CDE654-XX,64.5
+INC0402,SONY,FW85Z40P,auto_match,ok,4510599,94.11764705882352,11.764705882352942,4510599.0,typo,True,auto_match,False,INC0402,False,Sony,FW-85Z40P,85.0
+INC0403,AHA,HYBRIDQ8112A,auto_match,ok,4515483,100.0,8.333333333333343,4515483.0,brand_variant,True,auto_match,False,INC0403,False,AHA Inc.,HYBRID-Q8112A,85.6
+INC0404,VIEWSONIC,IN8621C2C,auto_match,ok,4481375,100.0,11.111111111111114,4481375.0,duplicate_of_clean,True,auto_match,False,INC0100,True,Viewsonic,IN8621C-2C,85.6
+INC0405,PHILIPS,75BDL4512D,auto_match,ok,4670194,100.0,10.0,4670194.0,brand_variant,True,auto_match,False,INC0405,False,PHILIPS Inc.,75BDL4512D,
+INC0406,HISENSE,86X1EE,auto_match,ok,3531127,100.0,100.0,3531127.0,lower,True,auto_match,False,INC0406,False,Hisense,86x1ee,85.6
+INC0407,HISENSE,86DM66G,auto_match,ok,4595654,100.0,14.285714285714278,4595654.0,hyphen_to_space,True,auto_match,False,INC0407,False,Hisense,86DM66G,85.6
+INC0408,KOORUI,27N5CA,auto_match,ok,2683753,100.0,16.666666666666657,2683753.0,hyphen_to_space,True,auto_match,False,INC0408,False,Koorui,27N5CA,27.0
+INC0409,SAMSUNG,LH55QBCNBGCXZA,auto_match,ok,2633266,100.0,7.142857142857139,2633266.0,duplicate_of_clean,True,auto_match,False,INC0126,True,Samsung,LH55QBCNBGCXZA,54.6
+INC0410,SICOMPUTER,SCENANI24,auto_match,ok,2370178,100.0,11.111111111111114,2370178.0,clean,True,auto_match,False,INC0410,False,Sicomputer,SCENA NI24,23.8
+INC0411,LG,55VSM5J,auto_match,ok,2382369,100.0,7.692307692307693,2382369.0,hyphen_to_space,True,auto_match,False,INC0411,False,Lg,55VSM5J #,54.6
+INC0412,SAMSUNG,WE65FX,auto_match,ok,4481388,100.0,16.666666666666657,4481388.0,hyphen_to_space,True,auto_match,False,INC0198,True,Samsung,WE65FX,64.5
+INC0413,HISENSE,55DM6D,review,tail_variant,2740376,92.3076923076923,15.384615384615387,2740376.0,typo,True,auto_match,True,,False,Hisense,55DM6D,54.6
+INC0414,NEWLINE,TT75238,review,ambiguous,3398259,85.71428571428572,0.0,,not_in_master,False,review,False,,False,Newline,TT-75238,75.0
+INC0415,PHILIPS,32BDL5050D,auto_match,ok,4499060,100.0,10.0,4499060.0,lower,True,auto_match,False,INC0415,False,Philips,32bdl5050d,31.5
+INC0416,SWEDX,UMX55K801,auto_match,ok,2683983,100.0,100.0,2683983.0,duplicate_of_retailer_words,True,auto_match,False,INC0040,True,Swedx,UMX-55K8-01 55in Commercial Display,54.6
+INC0417,LG,27BL85,review,tail_variant,2363762,92.3076923076923,15.384615384615387,2363762.0,typo,True,auto_match,True,,False,Lg,27BL85-#,
+INC0418,TRAULX,TX86P,auto_match,ok,3554059,100.0,20.0,3554059.0,clean,True,auto_match,False,INC0418,False,Traulx,TX86P,
+INC0419,NEWLINE,TT6523QAS,auto_match,ok,2545403,100.0,11.111111111111114,2545403.0,hyphen_to_space,True,auto_match,False,INC0419,False,Newline,TT 6523QAS,65.0
+INC0420,PHILIPS,32BDL4050Q,auto_match,ok,3998763,100.0,10.0,3998763.0,hyphen_to_space,True,auto_match,False,INC0420,False,Philips,32BDL4050Q,31.5
+INC0421,MAXHUB,B8650,auto_match,ok,4690734,100.0,20.0,4690734.0,brand_variant,True,auto_match,False,INC0421,False,MAXHUB Inc.,B8650,
+INC0422,SMART,SBIDT065P,auto_match,ok,4515618,100.0,11.111111111111114,4515618.0,hyphen_to_space,True,auto_match,False,INC0422,False,Smart,SBID T065 P,64.5
+INC0423,DABLIU,E1ML159Y,auto_match,ok,4514131,100.0,12.5,4514131.0,hyphen_to_space,True,auto_match,False,INC0423,False,Dabliu,E1M L159Y,97.5
+INC0424,SICOMPUTER,SCENANT86,auto_match,ok,2396901,100.0,11.111111111111114,2396901.0,brand_variant,True,auto_match,False,INC0424,False,SICOMPUTER Inc.,SCENA NT86,
+INC0425,MSI,PROMP272PM,auto_match,ok,3624430,100.0,10.0,3624430.0,clean,True,auto_match,False,INC0425,False,Msi,PRO MP272PM,
+INC0426,YEALINK,MEETINGDISPLAY89,review,ambiguous,4470520,93.75,0.4166666666666714,,not_in_master,False,review,False,,False,Yealink,MEETINGDISPLAY 89,85.7
+INC0427,PROWISE,PW1170980005,auto_match,ok,4723854,100.0,8.333333333333343,4723854.0,brand_variant,True,auto_match,False,INC0427,False,PROWISE Inc.,PW.1.17098.0005,97.5
+INC0428,LG,32BN88U4,review,tail_variant,2362706,93.33333333333333,5.833333333333329,,not_in_master,False,auto_match,True,,False,Lg,32BN88U4,31.5
+INC0429,ELO,ET4304L,auto_match,ok,3360618,100.0,14.285714285714278,3360618.0,hyphen_to_space,True,auto_match,False,INC0429,False,Elo,ET4304L,
+INC0430,PROMETHEAN,AP9B65,auto_match,ok,4586382,100.0,23.07692307692308,4586382.0,hyphen_to_space,True,auto_match,False,INC0430,False,Promethean,AP9 B65,
+INC0431,PHILIPS,172B9TN,auto_match,ok,2351996,100.0,14.285714285714278,2351996.0,hyphen_to_space,True,auto_match,False,INC0039,True,Philips,172B9TN,17.0
+INC0432,MAXHUB,T8650,auto_match,ok,4012740,100.0,20.0,4012740.0,duplicate_of_lower,True,auto_match,False,INC0346,True,Maxhub,t8650,85.6
+INC0433,SAMSUNG,QH43C,auto_match,ok,2507627,100.0,20.0,2507627.0,lower,True,auto_match,False,INC0433,False,Samsung,qh43c,42.5
+INC0434,ASUS,BE27UCR,review,tail_variant,4726574,93.33333333333333,13.333333333333329,4726574.0,typo,True,auto_match,True,,False,Asus,BE27UC-R,27.0
+INC0435,SAMSUNG,LH65QMREBGCXZA,auto_match,ok,2349067,100.0,7.142857142857139,2349067.0,brand_variant,True,auto_match,False,INC0435,False,SAMSUNG Inc.,LH65QMREBGCXZA,
+INC0436,SHARP,PNME862,auto_match,ok,3722650,100.0,7.692307692307693,3722650.0,retailer_words,True,auto_match,False,INC0436,False,Sharp,PN-ME862 86in Commercial Display,85.6
+INC0437,CLEVERTOUCH,CLEVERTOUCHUXPRO86,auto_match,ok,2349868,100.0,5.555555555555557,2349868.0,hyphen_to_space,True,auto_match,False,INC0437,False,Clevertouch,"CLEVERTOUCH UX PRO 86""",85.6
+INC0438,SAMSUNG,QB13RM,auto_match,ok,2453011,100.0,7.692307692307693,2453011.0,retailer_words,True,auto_match,False,INC0438,False,Samsung,QB13R-M 13in Commercial Display,
+INC0439,SHARP,PNLB753,auto_match,ok,4586804,100.0,14.285714285714278,4586804.0,duplicate_of_brand_variant,True,auto_match,False,INC0220,True,SHARP Inc.,PN-LB753,75.0
+INC0440,BENQ,SH5504C,auto_match,ok,3814665,100.0,7.692307692307693,3814665.0,lower,True,auto_match,False,INC0440,False,Benq,sh5504c,55.0
+INC0441,VIEWSONIC,IFP86G1,auto_match,ok,2732803,100.0,6.666666666666671,2732803.0,lower,True,auto_match,False,INC0441,False,Viewsonic,ifp86g1,85.6
+INC0442,CHANGJIA,TE75YYTE75CJTE75SE75T75TP75SC75GL75VW75DS65SMA9L75VOVA753QTP75TM75SMA875SMA8L75SMA975SMA11L75SMA1175SMA75CANBE09STANDSFORNUMBERAZAZ,auto_match,ok,3892309,100.0,19.841269841269835,3892309.0,brand_variant,True,auto_match,False,INC0442,False,CHANGJIA Inc.,"TE75YY, TE75CJ, TE75**, SE75**, T75***##, TP75**##, SC75**##, GL75**##, VW75**##, DS65**##, SMA9L75**, VOVA75*3**, QTP75****, TM75**##, SMA-875**, SMA8L75**, SMA975**, SMA11L75**, SMA1175**, SMA75***.  # CAN BE (0-9), * STANDS FOR NUMBER (A-Z & A-Z)",75.0
+INC0443,IBOARD/STARBOARD,TEIT75E1,auto_match,ok,3619571,100.0,12.5,3619571.0,hyphen_to_space,True,auto_match,False,INC0443,False,Iboard/Starboard,TE IT 75E1,75.0
+INC0444,IBOARD/STARBOARD,TEIT75E5,review,ambiguous,3619567,87.5,0.0,,not_in_master,False,review,False,,False,Iboard/Starboard,TE-IT-75E5,75.0
+INC0445,CLEVERTOUCH,PROSERIES375,auto_match,ok,4439352,100.0,8.333333333333343,4439352.0,hyphen_to_space,True,auto_match,False,INC0445,False,Clevertouch,"PRO SERIES 3 75""",74.5
+INC0446,LG,75TR3PNI,auto_match,ok,3361006,100.0,12.5,3361006.0,retailer_words,True,auto_match,False,INC0446,False,Lg,75TR3PN-I 75in Commercial Display,
+INC0447,EIZO,FLEXSCANEV3851X,auto_match,ok,4528800,100.0,6.666666666666671,4528800.0,clean,True,auto_match,False,INC0447,False,Eizo,FLEXSCAN EV3851X,37.5
+INC0448,MSI,MODENMD2712PW,auto_match,ok,2636071,96.2962962962963,7.407407407407419,2636071.0,typo,True,auto_match,False,INC0448,False,Msi,MODEN MD2712PW,27.0
+INC0449,BENQ,RE705D,auto_match,ok,4623317,92.3076923076923,6.593406593406584,4623317.0,typo,True,auto_match,False,INC0449,False,Benq,RE705D,75.0
+INC0450,HISENSE,43DP0GE,auto_match,ok,4471255,93.33333333333333,100.0,4471255.0,typo,True,auto_match,False,INC0450,False,Hisense,43DP0GE,42.5
+INC0451,I3TOUCH,I3TOUCHVONE7509AZAZHYPHENORBLANK,auto_match,ok,3798856,100.0,6.25,3798856.0,duplicate_of_brand_variant,True,auto_match,False,INC0060,True,I3TOUCH Inc.,"I3TOUCH V-ONE 75********(*=0-9, A-Z, A-Z, +, - (HYPHEN), /, \ OR BLANK)",75.0
+INC0452,NEWLINE,TT8626QELT,auto_match,ok,4586791,100.0,10.0,4586791.0,lower,True,auto_match,False,INC0452,False,Newline,tt-8626qelt,85.6
+INC0453,IBOARD,TEYL86,auto_match,ok,4613154,100.0,16.666666666666657,4613154.0,hyphen_to_space,True,auto_match,False,INC0453,False,Iboard,TE YL 86,
+INC0454,MAXHUB,ND75CMB,auto_match,ok,4514474,100.0,14.285714285714278,4514474.0,brand_variant,True,auto_match,False,INC0454,False,MAXHUB Inc.,ND75CMB,74.5
+INC0455,DELL,P2426E,auto_match,ok,4572943,100.0,7.692307692307693,4572943.0,retailer_words,True,auto_match,False,INC0333,True,Dell,P2426E 24in Commercial Display,24.1
+INC0456,SYNETECH,SYNETECHT6535V,review,ambiguous,3999649,100.0,3.7037037037036953,3999649.0,retailer_words,True,review,False,,False,Synetech,SYNETECH T6535-V 65in Commercial Display,64.5
+INC0457,SHARP,PNM982,auto_match,ok,4480568,100.0,7.692307692307693,4480568.0,clean,True,auto_match,False,INC0240,True,Sharp,PN-M982,
+INC0458,BENQ,RE86047,review,tail_variant,3477642,92.3076923076923,6.593406593406584,,not_in_master,False,auto_match,True,,False,Benq,RE86047,86.0
+INC0459,LG,27BR550Y,auto_match,ok,2402072,100.0,12.5,2402072.0,hyphen_to_space,True,auto_match,False,INC0459,False,Lg,27BR550Y,27.0
+INC0460,DELL,P2725DEF,auto_match,ok,3999505,100.0,6.666666666666671,3999505.0,lower,True,auto_match,False,INC0460,False,Dell,p2725def,27.0
+INC0461,ASUS,MB16NCG6,review,tail_variant,4498535,93.33333333333333,100.0,,not_in_master,False,auto_match,True,,False,Asus,MB16NCG6,16.0
+INC0462,BENQ,ST5504D,auto_match,ok,3999327,100.0,14.285714285714278,3999327.0,clean,True,auto_match,False,INC0462,False,Benq,ST5504D,
+INC0463,TCL,PID75P62N,auto_match,ok,4497544,100.0,11.111111111111114,4497544.0,retailer_words,True,auto_match,False,INC0463,False,Tcl,PID75P62N 75in Commercial Display,74.6
+INC0464,ASUS,VA249QGSJ,auto_match,ok,3722074,100.0,5.263157894736835,3722074.0,brand_variant,True,auto_match,False,INC0464,False,ASUS Inc.,VA249QGS-J,
+INC0465,CLEVERTOUCH,75LITEBYCLEVERTOUCH,auto_match,ok,4726134,100.0,5.263157894736835,4726134.0,retailer_words,True,auto_match,False,INC0465,False,Clevertouch,"75"" LITE BY CLEVERTOUCH 75in Commercial Display",74.5
+INC0466,BENQ,NE75001B,auto_match,ok,4517400,100.0,6.666666666666671,4517400.0,brand_variant,True,auto_match,False,INC0466,False,BENQ Inc.,NE75001B,75.0
+INC0467,LG,24BL650CB,auto_match,ok,2349888,100.0,11.111111111111114,2349888.0,typo,True,auto_match,False,INC0467,False,Lg,24BL650CB,
+INC0468,LENOVO,T27D40,auto_match,ok,4639154,100.0,7.692307692307693,4639154.0,retailer_words,True,auto_match,False,INC0468,False,Lenovo,T27D-40 27in Commercial Display,27.0
+INC0469,BENQ,RE9805AC,auto_match,ok,4731474,100.0,5.882352941176478,4731474.0,brand_variant,True,auto_match,False,INC0469,False,BENQ Inc.,RE9805AC,98.0
+INC0470,PHILIPS,75BDL5050D,auto_match,ok,4499063,100.0,10.0,4499063.0,retailer_words,True,auto_match,False,INC0470,False,Philips,75BDL5050D 75in Commercial Display,74.5
+INC0471,DELL,E426HSF,auto_match,ok,4576720,93.33333333333333,5.833333333333329,4576720.0,typo,True,auto_match,False,INC0471,False,Dell,E426HSF,23.8
+INC0472,BENQ,RE7505E,auto_match,ok,4572809,100.0,6.666666666666671,4572809.0,lower,True,auto_match,False,INC0472,False,Benq,re7505e,
+INC0473,HP,HPS5PRO549PMDQHDMNTR,auto_match,ok,4480907,100.0,100.0,4480907.0,clean,True,auto_match,False,INC0473,False,Hp,HP S5 PRO 549PM DQHD MNTR,49.0
+INC0474,PROWISE,PW1170750004,auto_match,ok,4586216,100.0,8.333333333333343,4586216.0,typo,True,auto_match,False,INC0474,False,Prowise,PW.117075.0004,
+INC0475,HISENSE,65MR6DE0,review,tail_variant,2515556,93.33333333333333,10.980392156862749,,not_in_master,False,auto_match,True,,False,Hisense,65MR6DE-0,64.5
+INC0476,AHA,HYBRIDQ7012A,auto_match,ok,4515853,100.0,8.333333333333343,4515853.0,hyphen_to_space,True,auto_match,False,INC0476,False,Aha,HYBRID Q7012A,74.5
+INC0477,PROWISE,PW1190650001,auto_match,ok,4517829,100.0,8.333333333333343,4517829.0,brand_variant,True,auto_match,False,INC0153,True,PROWISE Inc.,PW.1.19065.0001,65.0
+INC0478,LG,50UL5QE,auto_match,ok,4497644,100.0,14.285714285714278,4497644.0,clean,True,auto_match,False,INC0478,False,Lg,50UL5Q-E,
+INC0479,MAXHUB,U6541,auto_match,ok,4498399,100.0,20.0,4498399.0,retailer_words,True,auto_match,False,INC0479,False,Maxhub,U6541 65in Commercial Display,64.5
+INC0480,I3TOUCH,I3TOUCHEONE75I,auto_match,ok,3417553,100.0,7.142857142857139,3417553.0,retailer_words,True,auto_match,False,INC0480,False,I3Touch,I3TOUCH E-ONE 75I 75in Commercial Display,74.5
